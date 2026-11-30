@@ -14,8 +14,41 @@
      "링크": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzTkFzTFF4RzJ0RThfRTZ6ZTJfZ2V5ZVEzWElaWGllMkwtYVhNUkNsNFRXcnBTMU9GSWFjZFhybm13a0ZzNF90OU1uT3lXNWlTdkd2WlpuTUhPcTZ6VV9RZGZHbW82Z3BBUEFJdNIBcEFVX3lxTE9CTlZwRmpieFBfS0RRSjhIeFIzbmlVUWFMRzRhQXdYdGN5QmVJeU40OGtVamdFU0k4dm9QbVFjY0lhXzBUcl93SEtRcG1fVV9hN21TWjZlTW5uY1N3TXc5Y0c5RERpN2Z0eE52Nk5mQjk?oc=5"
     }
    ],
-   "요약필요": true,
-   "요약": null,
+   "요약필요": false,
+   "요약": {
+    "한줄": "친수성 나노입자 기반 유전자·핵산 전달 플랫폼을 개발해 글로벌 제약사에 기술이전하는 미국 소재 바이오텍이다 [1][2]",
+    "영위사업": [
+     "친수성 나노입자 유전자 전달 플랫폼 '나노갤럭시' 개발 [1][2]",
+     "면역세포·심장·폐·중추신경계 등 표적 조직 전달 효능을 내세운다 [2]",
+     "주요 파이프라인 BRZ-101(제1형 당뇨병), 모든 파이프라인이 비임상 단계 [1][2]",
+     "플랫폼 기술이전·공동연구 계약으로 수익을 내는 구조 [1]",
+     "미국 캘리포니아 본점 외국기업, 옛 사명 진에딧(2016년 설립) [1]"
+    ],
+    "포인트": [
+     "2024년 1월 제넨텍과 선급금 1,500만달러 포함 최대 6억4,400만달러 규모 기술이전 계약을 맺었다 [1]",
+     "에디타스메디슨(2019년)·사렙타(2022년) 라이선스, 리가켐바이오(2026년) 암백신 공동연구 이력이 있다 [1]",
+     "누적 투자유치는 약 1억2,000만달러이며 세콰이어캐피탈·일라이릴리·한국투자파트너스 등이 주주다 [2]",
+     "기술성평가 AA·A 등급을 받아 2026년 11월 19일 기술특례로 상장예심을 청구했다(주관 한국투자증권) [1][2]",
+     "공모 예정 680만주, 상장 예정 4,560만6,785주이며 가장 빠른 파이프라인은 2028년 임상 진입 계획이다 [1][2]"
+    ],
+    "refs": [
+     {
+      "n": 1,
+      "제목": "[단독]제넨텍과 기술이전 '브리즈바이오', 코스닥 상장예심 청구",
+      "매체": "더바이오",
+      "날짜": "2026-11-19",
+      "링크": "https://www.thebionews.net/news/articleView.html?idxno=30478"
+     },
+     {
+      "n": 2,
+      "제목": "브리즈바이오, '로슈 픽' 유전자플랫폼…\"임상 파이프라인 부재는 약점\"",
+      "매체": "머니투데이",
+      "날짜": "2026-11-24",
+      "링크": "https://supple.kr/news/cmwub25hxnxfkkwp8nl0ixddr"
+     }
+    ],
+    "작성": "2026-12-01"
+   },
    "메모": []
   }
  },

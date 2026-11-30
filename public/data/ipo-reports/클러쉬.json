@@ -14,8 +14,41 @@
      "링크": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UOWpsbUNpRnRPTkZCM0VyRnROdDJwNTcyeVpLR3ZBU0xtY09lZTIzQ0ZVaXJIclFLaEJ1LXV6Qm9nUnhFVHFxQVRlRm9aTkYxVGfSAVNBVV95cUxObG5MeUFWUzFJcUd1YlN4dEp6bnVxSS1XQWtPeTdQd0hjOEgwNTBXRHJtUWh2b3h4cy1Qdkcya25RZlRkbnlTNl9kYXotU2U5Z0dzTQ?oc=5"
     }
    ],
-   "요약필요": true,
-   "요약": null,
+   "요약필요": false,
+   "요약": {
+    "한줄": "GPU·NPU·CPU 등 이기종 AI 연산 자원을 한 플랫폼에서 관리하는 소프트웨어를 만들어 AI 인프라 운영사에 공급하는 기업이다 [1][2]",
+    "영위사업": [
+     "주력 제품 '엑셀레온': GPU·CPU·NPU 통합 자원관리 플랫폼 [1][2]",
+     "AI 모델 학습·배포, 데이터 관리, AI 에이전트 운영 지원 [2]",
+     "클러쉬를 거쳐 운영 중인 GPU는 7,000장이 넘는다 [1]",
+     "2025년 매출 375억원으로 첫 연간 영업흑자(회사 인터뷰 기준) [1]",
+     "디씨온·그린캣소프트(2025년), 링크밸류·한국에프디엑스네트웍스(2026년) 합병 [2]"
+    ],
+    "포인트": [
+     "총사업비 2조4,065억원 국가AI컴퓨팅센터 사업 컨소시엄에 중소기업으로 유일하게 참여한다 [1]",
+     "삼성SDS 주도 컨소시엄에서 GPU 자원 관리·오케스트레이션을 맡는다고 회사는 설명했다 [2]",
+     "2026년 1월 약 380억원 규모 프리IPO 투자를 마쳤다 [2]",
+     "2025년 감사보고서상 매출은 195억7,000만원, 영업이익 14억9,000만원으로 인터뷰 수치와 차이가 있다 [2]",
+     "기술성평가 A·BBB 등급을 받았고, 2026년 11월 13일 상장예심을 청구했다(주관 NH투자증권, 공모 160만주) [1][2]"
+    ],
+    "refs": [
+     {
+      "n": 1,
+      "제목": "클러쉬, 2.4조 국가AI컴퓨팅센터 사업 참여…중소기업 유일",
+      "매체": "서울경제",
+      "날짜": "2026-11-12",
+      "링크": "https://www.sedaily.com/article/20113433"
+     },
+     {
+      "n": 2,
+      "제목": "클러쉬, 코스닥 예심 청구…AI 사업 확장 속 성장의 질 '시험대'[IPO 엑스레이]",
+      "매체": "이투데이",
+      "날짜": "2026-11-16",
+      "링크": "https://supple.kr/news/cmwi9qsx87qcial9ppcusj3c8"
+     }
+    ],
+    "작성": "2026-12-01"
+   },
    "메모": []
   }
  },

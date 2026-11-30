@@ -32,8 +32,48 @@
      "링크": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDRVd3em9vQnhLVll0N3EyMVBqbjJPNEtNcXpDZFpsN3BqOFFkeE9zTzZmME1FeHBYMlo3bnpIQktITVFoX0c2U2N2UTk5ZkFpOUF2Q09Tcnk3SGtENjJla1JZcm16VkJPYVZ1bjJSYTJMU3lHOXdV0gF3QVVfeXFMUENFV3d6b29CeEtWWXQ3cTIxUGpuMk80S01xekNkWmw3cGo4UWR4T3NPNmYwTUV4cFgyWjduekhCS0hNUWhfRzZTY3ZROTlmQWk5QXZDT1NyeTdIa0Q2MmVrUllybXpWQk9hVnVuMlJhMkxTeUc5d1U?oc=5"
     }
    ],
-   "요약필요": true,
-   "요약": null,
+   "요약필요": false,
+   "요약": {
+    "한줄": "화장품 첨가제와 이차전지 전해질(LiPF6) 등 특수 정밀화학 소재를 만들어 화장품·배터리 업체에 공급하는 기업이다 [1][2]",
+    "영위사업": [
+     "화장품 첨가제(HDO)가 주력으로 2026년 3분기 누적 매출의 64.2% [2]",
+     "이차전지 전해액 핵심 원료 육불화인산리튬(LiPF6) 생산 [2]",
+     "감열지 염료 생산(2024년 4분기 중단 후 2026년 8월 재개) [2]",
+     "SK온·동화일렉트로라이트·천보와 전해질 장기공급계약 체결 [2]",
+     "2025년 매출 401억원, 영업손실 56억원(개별) [2][3]"
+    ],
+    "포인트": [
+     "2026년 3분기 누적 매출은 475억원으로 전년 동기 대비 79.8% 늘었다 [2]",
+     "컴퍼니케이·아주IB·산업은행 등 FI와 동화일렉트로라이트·천보(SI) 등에서 누적 약 930억원을 유치했다 [3]",
+     "2026년 11월 19일 소부장 특례로 상장예심을 통과했고 주관사는 한국투자증권이다 [1][3]",
+     "140만주를 주당 18,000~20,000원에 공모할 계획이다 [2]",
+     "공모자금 대부분은 군산공장 전해질 생산능력을 연 5,000톤에서 1만톤으로 늘리는 데 쓴다 [2]"
+    ],
+    "refs": [
+     {
+      "n": 1,
+      "제목": "'특수 정밀화학 소재 제조사' 피지티, 코스닥 상장예심 통과",
+      "매체": "연합뉴스",
+      "날짜": "2026-11-19",
+      "링크": "https://supple.kr/news/cmwo2d5fgpgtakwp87k1r96vo"
+     },
+     {
+      "n": 2,
+      "제목": "(IPO인사이트)피지티, 공모금으로 증설…남은 600억 조달이 변수",
+      "매체": "IB토마토",
+      "날짜": "2026-11-20",
+      "링크": "https://www.ibtomato.com/ExternalView.aspx?type=1&no=20218"
+     },
+     {
+      "n": 3,
+      "제목": "컴퍼니케이 투자한 '피지티', 소부장 특례 상장 도전장",
+      "매체": "뉴스톱",
+      "날짜": "2026-03-03",
+      "링크": "https://www.newstopkorea.com/news/articleView.html?idxno=43551"
+     }
+    ],
+    "작성": "2026-12-01"
+   },
    "메모": []
   }
  },

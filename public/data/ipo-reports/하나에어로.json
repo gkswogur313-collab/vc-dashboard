@@ -56,8 +56,41 @@
      "링크": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfb0FBUzlRNHBycGp1VWZvczdUTTFCQ2NvWUo1ZnBfUHB2NFAwel9JbVluc3FxVzJXUWRYZEtUYS1PV19iaGRsY0xsSzJPaFAxT3FUN0JCbWxJekVJX043bWdhNjhMODVBVlN6UDJOcWtld9IBdkFVX3lxTE55MHJOczM3cFVFbk1DdDVDRXZGd2U4SEpYUUh2SzI2aGJ6ZHplODRBVjcyTEtZWFhVNm5DdWZleE52WGdWQ3haalJ1X2QyYzB4VTQ0OVlvZDRlZlFnOWpabmJlSF82aU9POUNmekVwNjFZZ3o4UUE?oc=5"
     }
    ],
-   "요약필요": true,
-   "요약": null,
+   "요약필요": false,
+   "요약": {
+    "한줄": "항공기 치공구·구조부품·기체 조립을 수행해 KAI·미국 벨 등에 헬기 동체 등 구조물을 공급하는 항공 제조 기업(하나에어로다이내믹스)이다 [1][2]",
+    "영위사업": [
+     "항공기 조립용 치공구 설계·제작, 부품 가공, 기체 구조물 조립 [2]",
+     "주력 제품은 헬기 동체 구조물, 주요 고객은 KAI·미국 벨 [1]",
+     "Bell 412 헬기 동체 구조물이 2026년 상반기 매출의 26.4% [2]",
+     "한화에어로스페이스·GA-ASI 무인기 '모하비' 국산화 협력사로 참여 [1]",
+     "2025년 매출 333억원, 영업이익 49억원 [1]"
+    ],
+    "포인트": [
+     "2007년 설립됐고 유일기술투자가 운용하는 구조혁신펀드가 지분 100%를 보유해 왔다 [1]",
+     "2026년 상반기 매출 206억원, 영업이익 48억원으로 2025년 연간 이익에 육박했다 [1]",
+     "공모가 5,700원(밴드 상단)에 일반청약 경쟁률 1,851.14대 1, 증거금 약 5조8,033억원을 기록했다 [2]",
+     "공모자금은 대형 판금 성형·열처리 설비와 공장 신축 등 생산설비 확충에 쓴다 [2]",
+     "2026년 11월 20일 코스닥에 상장했고 주관사는 IBK투자증권이다 [2]"
+    ],
+    "refs": [
+     {
+      "n": 1,
+      "제목": "구조혁신펀드가 키운 '하나에어로다이내믹스', 코스닥 공모 채비",
+      "매체": "넘버스",
+      "날짜": "2026-10-02",
+      "링크": "https://www.numbers.co.kr/news/articleView.html?idxno=22947"
+     },
+     {
+      "n": 2,
+      "제목": "하나에어로다이내믹스, 일반청약 1851대 1 기록...청약증거금 5조8033억",
+      "매체": "핀포인트뉴스",
+      "날짜": "2026-11-11",
+      "링크": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=503166"
+     }
+    ],
+    "작성": "2026-12-01"
+   },
    "메모": [
     "DART 증권신고서를 찾지 못함(고유번호 없음)"
    ]

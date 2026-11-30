@@ -56,8 +56,41 @@
      "링크": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNS0JCYlRnbjhfYW00UFdyNEFma3N0TXJWS2JwWHgtT1hUQjZNY3pUTXN0N1B4SWFIRzZ6TUVILXIzZXJkMlk3UVNFVFRnSEc4RExESmZWMHdDMlpXRnNCWlZ1QmR0a0JQbGNmUzMtZVNUX0ZhVEtZZVNPRGh4Ynp3b21NWi1KVnBGVjJoTnRLWEpaZDhGaTlJMFpOdWF4UHYyaEs2VjV1ZHFpOWxCMUVhdHBTbjR1M2ZLeHdvZEJkMkY1V1QzN2Vwd2ozT0FnMXRzcHZKM3NYS0x3NXpXRFdHYzJFRGxxQmJUUTc2N0M1Qm1zdDFGTTdlRFBlc2JkNHZvdjNVay04UVBwbjBaNmc?oc=5"
     }
    ],
-   "요약필요": true,
-   "요약": null,
+   "요약필요": false,
+   "요약": {
+    "한줄": "무기체계에 내장되는 방산용 컴퓨터 보드·제어장비를 개발·생산해 국내외 방산업체에 공급하는 기업이다 [1][2]",
+    "영위사업": [
+     "방산용 내장형 컴퓨터 보드·핵심 전자장비·제어 시스템 개발·생산 [1]",
+     "유도무기·지상·해상·수중·항공우주 무기체계에 적용 [1]",
+     "천무 다연장로켓·K2 전차 등 수출 무기체계에 장비 납품 [1][2]",
+     "SMR 제어계측시스템 개발 등 원자력 분야로 사업 확장 [1][2]",
+     "2025년 매출 620억원(제품 466억원·연구개발용역 153억원), 영업이익 98억원 [2]"
+    ],
+    "포인트": [
+     "2009년 설립됐고 2024년 방위사업청 방산혁신기업으로 선정됐다 [2]",
+     "매출 비중 10% 이상 고객사 4곳이 전체 매출의 81.7%를 차지한다 [2]",
+     "독일 헨솔트가 절충교역으로 중앙영상처리장치 약 1,000만달러어치를 구매하기로 했다 [2]",
+     "2025년 수출 매출은 약 23억원으로 전체의 3.8%다 [2]",
+     "2026년 11월 11일 상장예심을 청구했다(주관 DB증권, 공모 80만주) [1][2]"
+    ],
+    "refs": [
+     {
+      "n": 1,
+      "제목": "무기 내장 컴퓨터 보드 제작사 인텔릭스, 코스닥 상장 예비심사 돌입",
+      "매체": "서울경제",
+      "날짜": "2026-11-12",
+      "링크": "https://m.sedaily.com/article/20113174"
+     },
+     {
+      "n": 2,
+      "제목": "인텔릭스, K방산 발판…해외 매출 확대 관건[IPO 엑스레이]",
+      "매체": "이투데이",
+      "날짜": "2026-11-13",
+      "링크": "https://www.etoday.co.kr/news/view/2647484"
+     }
+    ],
+    "작성": "2026-12-01"
+   },
    "메모": []
   }
  },

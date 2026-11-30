@@ -26,8 +26,40 @@
      "링크": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PSjBTYTZtNFlOM3RkbS1CaFA3ODBkNjAtY3IxRFREWm05NXpMUldNcXBQRWc3cjNGSGRja25vSnExWE9MbjduN0l4T2lCTzNJVFFzbWo2d1Z4ZFF1X3hURnQ3blBBWE1xYjdTVkd1Z091RFXSAXdBVV95cUxQLVQwbUt4WXA0emNnZml5TG11N2ZFa0llMFVpZG1DblNjbEVESy00V1Bwd1BQclBmcnJkeXQ2N3hlVGNNYkNDTFhsRnQ2Nm8ycGZ5ZU1YMER0SHFUUlFUY01VNmUwZFZSZjhFeE52TlRSeEZvRUVCYw?oc=5"
     }
    ],
-   "요약필요": true,
-   "요약": null,
+   "요약필요": false,
+   "요약": {
+    "한줄": "저온살균 장기유통 샐러드 등 신선·간편식품을 만들어 편의점·대형마트·외식업체 등에 공급하는 식품 제조사다 [1][2]",
+    "영위사업": [
+     "저온살균으로 유통기한을 늘린 샐러드로 국내 냉장 샐러드 시장을 개척했다 [1]",
+     "브랜드: 샐러드미인(샐러드), 쉐프엠(간편식), 젤리블리(젤리) [1]",
+     "B2B 고객: 편의점·대형마트·식자재 유통·외식 프랜차이즈·항공 기내식 [1]",
+     "자체 브랜드 B2C 채널도 운영해 판매 채널을 분산하고 있다 [1]",
+     "2025년 매출 980억원, 영업이익 76억원, 순이익 65억원 [1]"
+    ],
+    "포인트": [
+     "1995년 피자헛 샐러드바 독점 공급을 시작했다 [1]",
+     "매출은 2020년 640억원에서 2025년 980억원으로 늘었다 [1]",
+     "2026년 11월 12일 코스닥 상장예심을 통과했고 주관사는 미래에셋증권이다 [2]",
+     "상장 자금으로 연구개발·생산능력 확충, 간편식·디저트 확대, 해외 진출을 추진한다고 밝혔다 [1]"
+    ],
+    "refs": [
+     {
+      "n": 1,
+      "제목": "엠디에스코리아, 코스닥 상장 위한 예비심사청구서 제출",
+      "매체": "아시아경제",
+      "날짜": "2026-07-06",
+      "링크": "https://view.asiae.co.kr/article/2026070608094453418"
+     },
+     {
+      "n": 2,
+      "제목": "엠디에스코리아·범한메카텍, 코스닥 상장예심 통과",
+      "매체": "EBN",
+      "날짜": "2026-11-12",
+      "링크": "https://www.ebn.co.kr/news/articleView.html?idxno=1731499"
+     }
+    ],
+    "작성": "2026-12-01"
+   },
    "메모": []
   }
  },
