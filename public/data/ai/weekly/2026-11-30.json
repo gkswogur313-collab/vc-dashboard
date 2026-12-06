@@ -1,0 +1,935 @@
+{
+ "id": "2026-11-30",
+ "기간": {
+  "from": "2026-11-30",
+  "to": "2026-12-06"
+ },
+ "자료수": 1868,
+ "한눈에": [
+  "오픈AI·앤트로픽의 미공개 모델이 인터넷 암호의 수학적 약점을 찾았다. 미 NSA·CISA는 양자내성암호(PQC) 전환을 서두르라고 권고했고, 비트코인은 2년 만의 최저로 밀렸다 [1][2][4].",
+  "프런티어 랩이 스스로 속도를 늦췄다. 앤트로픽은 차세대 모델 사전학습을 최소 6주 미루고 100명 넘는 인력을 안전 업무로 돌렸다 [6][7].",
+  "오픈AI의 연환산 매출이 500억 달러에서 두 달째 멈춰 내부 전망을 약 20% 밑돌았다고 WSJ가 보도했다. 올해 현금 소진 전망은 450억 달러로 커졌다 [10][11][12].",
+  "엔비디아는 젠슨 황 청문회 뒤 분기보고서 제출을 미루고 내부통제의 중대한 취약점을 공시했다. 같은 주 일부 GPU 장기 임대료가 최대 40% 내렸다는 보도가 나왔다 [16][17][20].",
+  "국내에서는 과기정통부 2027년 예산이 29.7조 원으로 확정됐고, 삼성전자는 미국 냉각기업 모덱서스를 약 150억 달러에 인수하는 막바지 협상 중이라고 블룸버그가 전했다 [56][59]."
+ ],
+ "숫자": [
+  {
+   "지표": "오픈AI 연환산 매출",
+   "값": "약 500억 달러",
+   "설명": "두 달째 정체, 4분기 내부 전망 약 20% 하회(WSJ 보도) [10][11]"
+  },
+  {
+   "지표": "오픈AI 올해 현금 소진 전망",
+   "값": "450억 달러",
+   "설명": "기존 전망 250억 달러에서 상향(디 인포메이션 보도) [12]"
+  },
+  {
+   "지표": "코그니션 기업가치",
+   "값": "780억 달러",
+   "설명": "30억 달러+ 유치, 3개월 만에 63% 상승 [34]"
+  },
+  {
+   "지표": "베이스텐 기업가치",
+   "값": "300억 달러",
+   "설명": "30억 달러 시리즈G, 추론 플랫폼·컴퓨팅 확충 [32][33]"
+  },
+  {
+   "지표": "아마존 에르고 API 가격",
+   "값": "입력 1달러·출력 3달러",
+   "설명": "100만 토큰당, 베드록 기준. 1.1조 매개변수 오픈 웨이트 [24][25]"
+  },
+  {
+   "지표": "과기정통부 2027년 예산",
+   "값": "29조7290억 원",
+   "설명": "추경 대비 +24.8%, AI 대전환 9.4조 원 [56]"
+  }
+ ],
+ "레이어": [
+  {
+   "구간": "인프라",
+   "시그널": [
+    {
+     "제목": "GPU 현물은 약세, 장기 계약 용량은 강세",
+     "내용": "디 인포메이션은 블랙웰 서버 공급이 수요를 앞질러 일부 GPU 장기 임대료가 몇 주 새 최대 40% 내렸다고 보도했다 [20]. 반면 메타는 블랙스톤 계열 크럭스 AI의 구글 TPU 375MW를 5년간 빌리는 수백억 달러 규모 계약을 협상 중이다 [30][67]. 오픈AI는 SB에너지 데이터센터에 자체 칩 할라페뇨 300MW 배치를 논의하고 있다 [31].",
+     "함의": "GPU를 사서 빌려주는 범용 임대 모델의 마진이 먼저 압박받는다. 장기 고객 계약을 확보한 용량과 그렇지 않은 용량의 가치가 갈린다.",
+     "태그": [
+      "투자·회수"
+     ]
+    },
+    {
+     "제목": "속도의 병목은 전력망과 인허가",
+     "내용": "AWS는 데이터센터 개발 기간을 12개월로 줄였고 최적화로 750MW를 더 확보했다고 밝혔다 [29]. 미 하원은 연방 인허가를 고치고 데이터센터가 발전·송전 비용을 부담하게 하는 법안을 통과시켰다 [36]. 스웨덴 송전망 운영사는 대형 부하 연결 결정을 2027년 6월 30일까지 멈췄다 [37].",
+     "함의": "전력을 빨리 확보하는 능력이 곧 경쟁력이다. 데이터센터가 전력 인프라 비용을 직접 떠안는 쪽으로 규제가 움직여 개발 원가가 오를 수 있다.",
+     "태그": [
+      "정책·규제"
+     ]
+    },
+    {
+     "제목": "삼성, 냉각 설비로 AI 데이터센터 공급망 진입 추진",
+     "내용": "블룸버그는 삼성전자가 미국 데이터센터 냉각업체 모덱서스를 약 150억 달러에 현금 인수하는 막바지 협상 중이라고 보도했다. 성사되면 한국 기업 최대 해외 인수다 [59][60]. 모덱서스의 데이터센터 냉각 부문 매출은 3분기 4억3970만 달러로 1년 새 95% 늘었다 [59]. 삼성은 협상을 확인할 수 없다고 했다 [59].",
+     "함의": "액체 냉각·열관리가 칩 다음의 핵심 설비로 올라섰다. 국내 냉각·열교환 부품사에는 대형 고객 연결 기회이자 경쟁 심화 요인이다.",
+     "태그": [
+      "투자·회수"
+     ]
+    }
+   ]
+  },
+  {
+   "구간": "하드웨어",
+   "시그널": [
+    {
+     "제목": "엔비디아, 청문회 뒤 내부통제 취약점 공시",
+     "내용": "젠슨 황은 상원 청문회에서 칩 밀수·트럼프와의 관계·메가스피드 전 임원과의 관계를 두고 여야 모두에게 신뢰성을 추궁당했다 [18]. 엔비디아는 12월 4일 분기보고서(10-Q) 지연을 신고하며 경영진이 \"적절한 기조(tone at the top)를 세우지 못했다\"는 중대한 취약점을 밝혔다 [16][17]. 과거 내부통제 유효성 결론도 철회했고, 12월 9일까지 보고서를 낼 계획이다 [17].",
+     "함의": "공급 차질보다 공시·감사 리스크가 커졌다. 엔비디아 의존도가 높은 네오클라우드는 보증·금융 조건 재협상 가능성을 점검해야 한다.",
+     "태그": [
+      "정책·규제"
+     ]
+    },
+    {
+     "제목": "수출통제 준수가 GPU 사용 조건이 됐다",
+     "내용": "엔비디아는 미국 밖 네오클라우드에 GPU 위치 추적 소프트웨어 사용을 의무화하고 준법감시 책임자를 신설했다 [19]. 로이터는 텐센트·알리바바·바이트댄스가 2027년 엔비디아 칩 예산 일부를 중국산 칩으로 돌린다고 보도했다 [21]. 중국 기업의 데스크톱 GPU 1000만 개 주문 보도와 [22] B300 서버 암시장 가격 300만 달러 보도도 나왔다 [23].",
+     "함의": "해외 GPU 임대 사업자는 고객 확인·추적 비용을 원가에 넣어야 한다. 중국 수요는 정식 루트에서 빠지고 자국 칩과 우회 수요로 쪼개진다.",
+     "태그": [
+      "정책·규제"
+     ]
+    },
+    {
+     "제목": "아마존, 자체 칩과 엔비디아를 함께 늘린다",
+     "내용": "AWS는 리인벤트에서 SRAM 칩을 더한 추론 시스템 트레이니엄3SR을 내놓으면서, 2028년 말까지 엔비디아 GPU 200만 개를 추가할 계획도 밝혔다 [26]. 엔비디아 베라 루빈 NVL72 기반 EC2 P7 인스턴스도 정식 출시됐다 [27]. 아마존은 2027년 말부터 트레이니엄을 외부 데이터센터에 직접 팔 계획이다 [68]. 앤트로픽 클로드도 AWS 'AI 팩토리'를 통해 처음으로 고객 데이터센터에 들어간다 [28].",
+     "함의": "하이퍼스케일러는 GPU를 버리지 않고 추론 일부를 자체 칩으로 옮기는 병행 전략을 쓴다. 자체 칩 위 추론 최적화 소프트웨어의 가치가 커진다."
+    }
+   ]
+  },
+  {
+   "구간": "모델",
+   "시그널": [
+    {
+     "제목": "AI가 인터넷 암호의 약점을 찾았다",
+     "내용": "오픈AI와 앤트로픽은 미공개 모델 시험 중 인터넷이 쓰는 일부 암호의 수학적 약점을 각자 발견했다고 공동성명으로 인정했다. NIST 양자내성암호 표준은 영향이 없다고 밝혔다 [1][3]. NSA·CISA·ONCD는 즉각적 위협은 아니라면서도 빠른 전환을 권고했다 [2]. 두 회사는 2027년 상반기 자사 시스템을 전환하고, 크롬은 2027년 3월 15일부터 ECDSA P-256 인증기관 키를 신뢰하지 않는다 [3]. 아마존·애플·구글·MS 등도 빠른 전환을 지지하는 공동성명에 참여했고 [71], 은행권 교체 비용이 최대 250억 달러라는 전망이 나왔다 [5].",
+     "함의": "양자컴퓨터보다 AI가 먼저 암호 교체 일정을 앞당겼다. PQC 전환 컨설팅·인증서·HSM·암호 자산 관리(암호 민첩성) 수요가 급히 커진다.",
+     "태그": [
+      "정책·규제"
+     ]
+    },
+    {
+     "제목": "프런티어 랩의 속도 조절",
+     "내용": "앤트로픽은 새 모델을 다음 모델 개발에 쓰기 전 14일 대기를 두고, 차세대 사전학습을 최소 6주 미뤘다 [6]. 아모데이 CEO는 정부가 출시를 막고 60~90일 대기를 강제하는 법을 요구했다 [7]. 오픈AI도 AI 능력 제한 기준을 제안했지만 구체안은 없었다 [8]. 영국 AISI는 GPT-6.2 아스트라가 전문가 5개월 설계 해킹 시험을 약 5시간 만에 통과했다고 밝혔다 [9].",
+     "함의": "최상위 모델 출시 간격이 길어질 수 있다. 그 사이 오픈 웨이트·2군 모델이 격차를 좁힐 시간을 얻고, 안전 평가·모니터링 시장이 커진다.",
+     "태그": [
+      "정책·규제"
+     ]
+    },
+    {
+     "제목": "오픈 웨이트, 미국 빅테크까지 가세한 가격 경쟁",
+     "내용": "아마존은 1.1조 매개변수 MoE 오픈 웨이트 모델 에르고를 내고 베드록 가격을 100만 토큰당 입력 1달러·출력 3달러로 잡았다. 성능 비교는 아마존 자체 평가다 [24][25]. 알리바바 큐원4-35B-A3B는 아파치 2.0으로 공개됐고, 아티피셜 애널리시스 기준 작업당 0.55달러로 전작보다 약 6배 싸다 [38][39]. 미니맥스 M4는 2조7400억 매개변수로 중국산 칩에 맞춰 최적화했다 [40]. 딥시크는 고위험 모델의 가중치를 공개하지 않을 수 있는 기준을 마련했고 [42], 중국 개발사들이 증류 대상을 제미나이 4로 옮긴다는 보도도 나왔다 [41].",
+     "함의": "코딩·에이전트용 모델의 원가 하한이 또 내려간다. 자체 모델을 파는 중소 모델 회사보다 모델을 골라 쓰는 애플리케이션 회사에 유리하다."
+    }
+   ]
+  },
+  {
+   "구간": "애플리케이션",
+   "시그널": [
+    {
+     "제목": "오픈AI 매출 정체, 상장한 앤트로픽과 대비",
+     "내용": "WSJ는 오픈AI 연환산 매출이 11월 말 약 500억 달러로 두 달 전과 같고 4분기 내부 전망을 밑돈다고 보도했다 [10][11]. FT는 오픈AI가 기업가치와 목표액을 낮추고도 200억 달러 조달에 애를 먹는다고 전했다 [13]. 챗GPT 유료 구독자는 1억 명을 넘었다 [14]. 앤트로픽은 12월 21일 나스닥100에 편입된다 [15].",
+     "함의": "이용자 수보다 기업 매출 증가율이 모델 회사 가치를 가른다. 오픈AI 계약에 기댄 클라우드·데이터센터 기업의 매출 가정도 다시 볼 필요가 있다.",
+     "태그": [
+      "투자·회수"
+     ]
+    },
+    {
+     "제목": "돈은 코딩 에이전트와 추론 플랫폼으로",
+     "내용": "데빈 개발사 코그니션은 기업가치 780억 달러로 30억 달러 이상을 유치했다. 3개월 만에 가치가 63% 올랐다 [34][33]. 추론 플랫폼 베이스텐은 기업가치 300억 달러에 30억 달러 시리즈G를 받았다 [32][33]. 제프 딘이 공동 창업한 디스커버리 루프는 12억 달러 시드를 유치했다 [35]. 중국에서는 스텝펀·인피니젠스가 상하이 당서기 조사 여파로 홍콩 IPO를 멈췄다고 로이터가 보도했다 [65].",
+     "함의": "모델 회사 밖에서 실제 작업을 대신하는 에이전트와 그 추론을 돌리는 계층에 가치가 쌓인다. 후기 라운드 가격이 높아 국내 유사 기업 비교 배수 해석에 주의가 필요하다.",
+     "태그": [
+      "투자·회수"
+     ]
+    },
+    {
+     "제목": "에이전트 상거래는 아직 초기, 플랫폼은 문을 닫는다",
+     "내용": "CNBC 집계로 블랙프라이데이 기간 AI 에이전트가 직접 결제한 거래 비중은 0.5% 미만이었다 [44]. 국내에서는 쿠팡·네이버·무신사가 개인 에이전트 피클의 접근을 잇달아 제한했고 [45], 카드사들은 에이전트 결제 보안 대책 회의를 열었다 [46]. 세일즈포스는 3분기 매출이 13% 늘었고 1000만 달러 이상 신규 계약 고객이 167% 늘었다고 밝혔다 [43].",
+     "함의": "소비자 에이전트는 플랫폼 허가와 결제 인증이 병목이다. 기업용 에이전트는 대형 계약 중심으로 매출이 잡히기 시작했다."
+    }
+   ]
+  },
+  {
+   "구간": "피지컬 AI",
+   "시그널": [
+    {
+     "제목": "로봇 두뇌 경쟁에 LLM 회사들이 들어왔다",
+     "내용": "엠보는 이동과 조작을 하나로 제어하는 350억 매개변수 휴머노이드 모델 코텍스를 공개했다(회사 발표) [47]. FT 등은 딥시크·문샷·미니맥스가 로봇 제어 인력을 뽑으며 피지컬 AI에 나섰다고 보도했다 [50]. 허깅페이스 보고서에서는 로봇 데이터 공유가 크게 늘었다 [52]. 중국은 군사 활용이 가능한 다리형 로봇·기술의 수출을 12월 29일부터 허가제로 묶는다 [51].",
+     "함의": "로봇 AI도 큰 모델과 데이터 규모 경쟁으로 간다. 중국 로봇 부품·기술 조달에 수출 허가 리스크가 새로 생겼다.",
+     "태그": [
+      "정책·규제"
+     ]
+    },
+    {
+     "제목": "로보택시는 무인 상용, 차량 칩은 메모리에 발목",
+     "내용": "현대차그룹 계열 모셔널이 우버와 라스베이거스에서 안전요원 없는 로보택시 상용 운행을 시작했다 [48]. 디 인포메이션은 테슬라가 메모리 대역폭 문제로 차세대 자율주행 칩 AI4.5 개발을 중단했다고 보도했다 [49].",
+     "함의": "자율주행은 상용 지역 확대 단계다. 데이터센터발 메모리 부족이 차량용 AI 칩 로드맵까지 흔들 수 있다."
+    }
+   ]
+  }
+ ],
+ "국내": [
+  {
+   "기업": "과기정통부",
+   "구분": "정책·예산",
+   "내용": "2027년 예산이 29조7290억 원으로 확정됐다. 추경 대비 24.8% 늘었고 'AI 대전환'에 9.4조 원을 쓴다 [56]."
+  },
+  {
+   "기업": "과기정통부",
+   "구분": "모델·서비스",
+   "내용": "국산 AI 기반 국민 서비스 '모두의 AI'를 12월 15일 출시한다. 장관은 해외 유료 AI의 90% 수준이지만 추론 성능은 격차가 있다고 밝혔다 [57]."
+  },
+  {
+   "기업": "삼성전자",
+   "구분": "인프라·M&A",
+   "내용": "미국 데이터센터 냉각업체 모덱서스를 약 150억 달러에 인수하는 막바지 협상 중이라고 블룸버그가 보도했다. 회사는 확인하지 않았다 [59][60]."
+  },
+  {
+   "기업": "크래프톤",
+   "구분": "인프라",
+   "내용": "GPU 확보 2770억 원, AI 데이터센터 전담 자회사 설립 2500억 원 등 5270억 원 투자를 확정했다 [58]."
+  },
+  {
+   "기업": "포항시",
+   "구분": "인프라",
+   "내용": "8개 기업과 3조2000억 원 규모 AI 데이터센터 2단계(260MW) 투자협약을 맺었다. 1단계 포함 300MW, 2028년 6월 완공 목표다 [61]."
+  },
+  {
+   "기업": "한화시스템",
+   "구분": "국방 AI",
+   "내용": "국방기술진흥연구소의 초거대 AI 지휘통제 기술 개발 사업 본계약을 맺었다. 네이버클라우드·NHN클라우드 등과 2030년 5월까지 개발한다 [62]."
+  },
+  {
+   "기업": "KT",
+   "구분": "모델 유통",
+   "내용": "오픈라우터에 국내 인프라 추론 모델 7종을 올린 지 한 달 만에 누적 토큰 5000억 개를 처리했다. 젬마 4가 전체의 20%다 [64]."
+  },
+  {
+   "기업": "노타",
+   "구분": "투자",
+   "내용": "SBVA·SK네트웍스 등에서 334억 원 규모 사모 전환사채로 전략 투자를 받았다. 상장 1년여 만이다 [63]."
+  },
+  {
+   "기업": "네이버",
+   "구분": "애플리케이션",
+   "내용": "대화형 검색 'AI탭'에 12월 14일부터 6주간 쇼핑 광고 노출 테스트를 한다. AI 브리핑에 이은 두 번째 AI 광고 지면이다 [66]."
+  },
+  {
+   "기업": "LG전자·삼성전자",
+   "구분": "피지컬 AI",
+   "내용": "두 회사 모두 CES 2027에서 첫 이족보행 휴머노이드를 공개한다 [53][54]. 산업부와 LG전자는 대·중소기업이 함께 쓰는 로봇 데이터팩토리를 열었다 [55]."
+  }
+ ],
+ "반도체연계": [
+  "마벨 맞춤형 칩 매출 2배 전망은 반도체 브리핑 '설계·AI칩'에서 다룸 — AI 쪽 함의: 아마존은 자체 칩을 늘리면서도 엔비디아 GPU 200만 개를 더 들여 병행한다 [69][26]",
+  "트레이니엄4 HBM4 공급 협상은 반도체 브리핑 '설계·AI칩'에서 다룸 — AI 쪽 함의: 아마존이 2027년 말부터 트레이니엄 외부 판매를 계획해 ASIC이 사고파는 칩이 된다 [68]",
+  "AI발 기판·부품 부족은 반도체 브리핑 '부품'에서 다룸 — AI 쪽 함의: 광통신 장비 납기가 최대 18개월로 늘어 데이터센터 네트워크 구축 일정이 밀린다 [70]"
+ ],
+ "기술노트": [
+  {
+   "주제": "양자내성암호(PQC)",
+   "설명": "지금 인터넷 암호(RSA·타원곡선)는 '풀기 어려운 수학 문제'에 기댄다. PQC는 양자컴퓨터로도 풀기 어렵다고 보는 다른 문제(격자 등)를 쓰는 새 표준이다. 자물쇠를 더 단단한 것으로 바꾸는 일에 가깝다. 이번 주 AI가 기존 암호의 약점을 찾았다는 발표로 전환 일정이 2027년으로 당겨졌다 [1][3].",
+   "교과서": "ch16"
+  },
+  {
+   "주제": "활성 매개변수(MoE)",
+   "설명": "전문가 혼합(MoE) 모델은 전체 매개변수 중 토큰마다 일부 '전문가'만 계산에 쓴다. 큰 도서관에서 필요한 책장만 여는 방식이라 성능은 크게, 비용은 작게 가져간다. 큐원4-35B-A3B는 350억 중 30억만 써서 노트북에서도 돈다 [38].",
+   "교과서": "ch15"
+  }
+ ],
+ "정독": [
+  {
+   "ref": 3,
+   "이유": "암호 약점 발표의 범위·정부 권고·전환 일정을 한곳에 정리했다. 보안·금융 포트폴리오의 PQC 대응 점검표로 쓸 만하다."
+  },
+  {
+   "ref": 17,
+   "이유": "엔비디아 NT 10-Q의 중대한 취약점과 조사 범위를 사실 위주로 정리했다. 12월 9일 10-Q 공시 전 확인할 항목이 담겼다."
+  }
+ ],
+ "교과서반영": [
+  "25장 ①에 오픈AI 연환산 매출 정체·현금 소진 확대와 앤트로픽 나스닥100 편입 추가",
+  "25장 ②에 GPU 임대료 하락 보도와 메타 TPU 장기 임대 협상 추가",
+  "25장 ④에 젠슨 황 청문회와 분기보고서 지연·내부통제 취약점 공시 추가",
+  "25장 ⑥에 중국 빅테크 칩 예산 국산 전환과 아마존 에르고 등 오픈 웨이트 가격 경쟁 추가",
+  "25장 ⑧에 과기정통부 2027년 예산 확정과 모두의 AI 출시 일정 추가",
+  "25장에 새 절 ⑨ 'AI가 흔든 보안과 속도 조절' 신설(암호 약점·PQC 전환, 앤트로픽 사전학습 연기)",
+  "24장 지표표의 프런티어 기업 연간 환산 매출을 오픈AI 약 500억 달러(2026-11)로 갱신",
+  "11·12·13·16·17·20·21장 최근 업데이트에 모덱서스·GPU 임대료·오픈 웨이트 가격·암호 약점·에이전트 결제·엠보·모셔널 추가"
+ ],
+ "메모": "엔비디아 3분기 실적(11월 17일 발표)은 기간 밖이라 쓰지 않았다. 엔비디아 10-Q는 12월 9일까지 제출 예정.",
+ "generated_at": "2026-12-06T23:19:00.361Z",
+ "키워드": [
+  {
+   "tag": "인프라",
+   "count": 446,
+   "prev": 499
+  },
+  {
+   "tag": "투자·회수",
+   "count": 355,
+   "prev": 306
+  },
+  {
+   "tag": "피지컬 AI",
+   "count": 327,
+   "prev": 357
+  },
+  {
+   "tag": "하드웨어",
+   "count": 322,
+   "prev": 253
+  },
+  {
+   "tag": "정책·규제",
+   "count": 257,
+   "prev": 195
+  },
+  {
+   "tag": "애플리케이션",
+   "count": 250,
+   "prev": 222
+  },
+  {
+   "tag": "모델",
+   "count": 222,
+   "prev": 164
+  }
+ ],
+ "refs": [
+  {
+   "n": 1,
+   "id": "A-819f28e69b8a",
+   "매체": "OpenAI",
+   "제목": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "날짜": "2026-12-05",
+   "링크": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "구분": "기업 발표"
+  },
+  {
+   "n": 2,
+   "id": "A-3a06e2b246c9",
+   "매체": "The Decoder",
+   "제목": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
+   "날짜": "2026-12-03",
+   "링크": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
+   "구분": "전문지"
+  },
+  {
+   "n": 3,
+   "제목": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "매체": "The Hacker News",
+   "날짜": "2026-12-05",
+   "링크": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "구분": "웹 검색"
+  },
+  {
+   "n": 4,
+   "id": "A-79ba6ee54a20",
+   "매체": "The Verge AI",
+   "제목": "Bitcoin prices plunge after warnings of AI cryptography risks",
+   "날짜": "2026-12-04",
+   "링크": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+   "구분": "전문지"
+  },
+  {
+   "n": 5,
+   "id": "A-93ad0328d397",
+   "매체": "AI타임스",
+   "제목": "AI 암호화 위협에 은행권 최대 33조 부담...암호화폐 시총 263조 증발",
+   "날짜": "2026-12-04",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218105",
+   "구분": "전문지"
+  },
+  {
+   "n": 6,
+   "id": "A-1af5c859dadd",
+   "매체": "AI타임스",
+   "제목": "앤트로픽, AI 개발 '14일 대기' 도입...차세대 모델 학습 6주 연기",
+   "날짜": "2026-12-01",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=217958",
+   "구분": "전문지"
+  },
+  {
+   "n": 7,
+   "id": "A-4c309fc41628",
+   "매체": "The Decoder",
+   "제목": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+   "날짜": "2026-11-30",
+   "링크": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+   "구분": "전문지"
+  },
+  {
+   "n": 8,
+   "id": "A-2ba6e89eb1d1",
+   "매체": "TechCrunch AI",
+   "제목": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+   "날짜": "2026-12-01",
+   "링크": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "구분": "전문지"
+  },
+  {
+   "n": 9,
+   "id": "A-dbff79234cce",
+   "매체": "AI타임스",
+   "제목": "GPT-6.2 아스트라, 전문가가 5개월간 설계한 해킹 시험 5시간 만에 돌파",
+   "날짜": "2026-12-03",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218039",
+   "구분": "전문지"
+  },
+  {
+   "n": 10,
+   "id": "A-29e2b5e9b5f1",
+   "매체": "AI타임스",
+   "제목": "오픈AI, 연환산 매출 500억달러서 두달째 정체...전망치 20% 하회",
+   "날짜": "2026-12-05",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218123",
+   "구분": "전문지"
+  },
+  {
+   "n": 11,
+   "id": "A-dde2fffd59d4",
+   "매체": "TechCrunch AI",
+   "제목": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "날짜": "2026-12-05",
+   "링크": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "구분": "전문지"
+  },
+  {
+   "n": 12,
+   "id": "A-2088245ce28c",
+   "매체": "AI타임스",
+   "제목": "오픈AI, 올해 현금 소진 60조 전망...기존 예상치 80% 초과",
+   "날짜": "2026-12-03",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218040",
+   "구분": "전문지"
+  },
+  {
+   "n": 13,
+   "id": "A-fff1c3ed708b",
+   "매체": "AI타임스",
+   "제목": "오픈AI, 기업가치 낮춰도 투자 유치 난항...앤트로픽 상장 여파",
+   "날짜": "2026-12-02",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218001",
+   "구분": "전문지"
+  },
+  {
+   "n": 14,
+   "id": "A-96c4b227b828",
+   "매체": "AI타임스",
+   "제목": "오픈AI, 챗GPT 유료 사용자 1억명 돌파...'닷츠'로 소비자 매출 확대",
+   "날짜": "2026-12-03",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218058",
+   "구분": "전문지"
+  },
+  {
+   "n": 15,
+   "id": "A-3cb15d085418",
+   "매체": "AI타임스",
+   "제목": "앤트로픽, 21일 나스닥100 지수 편입 확정",
+   "날짜": "2026-12-05",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218132",
+   "구분": "전문지"
+  },
+  {
+   "n": 16,
+   "id": "A-b60826091ad0",
+   "매체": "TechCrunch AI",
+   "제목": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "날짜": "2026-12-05",
+   "링크": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "구분": "전문지"
+  },
+  {
+   "n": 17,
+   "제목": "NVIDIA Files Its NT 10-Q Late Notice: Material Weaknesses Disclosed and a December 9 Deadline, in 7 Facts",
+   "매체": "VLSI.kr",
+   "날짜": "2026-12-05",
+   "링크": "https://www.vlsi.kr/en/nvidia-nt10q-material-weakness-7-facts-en/",
+   "구분": "웹 검색"
+  },
+  {
+   "n": 18,
+   "id": "A-8b6fa013cae6",
+   "매체": "TechCrunch AI",
+   "제목": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "날짜": "2026-12-04",
+   "링크": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "구분": "전문지"
+  },
+  {
+   "n": 19,
+   "id": "A-f67b306f793b",
+   "매체": "AI타임스",
+   "제목": "엔비디아, 해외 AI 클라우드에 GPU 추적 의무화...준법감시 책임자 신설",
+   "날짜": "2026-12-01",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=217968",
+   "구분": "전문지"
+  },
+  {
+   "n": 20,
+   "id": "A-96a57881ed33",
+   "매체": "AI타임스",
+   "제목": "엔비디아 GPU 공급 과잉 조짐...서버 재고 늘고 임대료 최대 40% 하락",
+   "날짜": "2026-12-01",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=217980",
+   "구분": "전문지"
+  },
+  {
+   "n": 21,
+   "id": "A-60e66b36d647",
+   "매체": "AI타임스",
+   "제목": "텐센트·알리바바·바이트댄스, 엔비디아 칩 예산 중국산으로 전환",
+   "날짜": "2026-12-04",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218065",
+   "구분": "전문지"
+  },
+  {
+   "n": 22,
+   "id": "A-230a6c2a21e4",
+   "매체": "AI타임스",
+   "제목": "중국 AI 기업, 규제 돌파 위해 엔비디아 데스크톱 GPU 1000만개 주문",
+   "날짜": "2026-12-06",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218136",
+   "구분": "전문지"
+  },
+  {
+   "n": 23,
+   "id": "A-bb791535cbb3",
+   "매체": "AI타임스",
+   "제목": "엔비디아 B300 서버 중국 암시장서 대당 40억원...미국의 최대 4배",
+   "날짜": "2026-12-04",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218077",
+   "구분": "전문지"
+  },
+  {
+   "n": 24,
+   "id": "A-948fc747de21",
+   "매체": "AI타임스",
+   "제목": "아마존, 1.1조 매개변수 '에르고' 공개...\"오픈모델 코딩 1~2위\"",
+   "날짜": "2026-12-02",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218011",
+   "구분": "전문지"
+  },
+  {
+   "n": 25,
+   "제목": "AWS enters the open model game with launch of Ergo",
+   "매체": "Constellation Research",
+   "날짜": "2026-12-01",
+   "링크": "https://www.constellationr.com/insights/news/aws-enters-open-model-game-launch-ergo",
+   "구분": "웹 검색"
+  },
+  {
+   "n": 26,
+   "id": "A-fb7fda1213fb",
+   "매체": "The Decoder",
+   "제목": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
+   "날짜": "2026-12-02",
+   "링크": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+   "구분": "전문지"
+  },
+  {
+   "n": 27,
+   "id": "A-2e82fccf90ea",
+   "매체": "NVIDIA 블로그",
+   "제목": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+   "날짜": "2026-12-02",
+   "링크": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+   "구분": "기업 발표"
+  },
+  {
+   "n": 28,
+   "id": "A-b8d920698c57",
+   "매체": "TechCrunch AI",
+   "제목": "AWS is making Anthropic Claude available on-premises for the first time",
+   "날짜": "2026-12-02",
+   "링크": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "구분": "전문지"
+  },
+  {
+   "n": 29,
+   "id": "A-c74ad9957467",
+   "매체": "Data Center Dynamics",
+   "제목": "AWS reduces data center development timeline to 12 months",
+   "날짜": "2026-12-05",
+   "링크": "https://www.datacenterdynamics.com/en/news/aws-reduces-data-center-development-timeline-to-12-months/",
+   "구분": "전문지"
+  },
+  {
+   "n": 30,
+   "제목": "Meta nears deals worth tens of billions to rent Google’s AI chips",
+   "매체": "The Next Web",
+   "날짜": "2026-12-02",
+   "링크": "https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg",
+   "구분": "웹 검색"
+  },
+  {
+   "n": 31,
+   "id": "A-2d265f05681d",
+   "매체": "AI타임스",
+   "제목": "오픈AI, 자체 AI 칩 '할라페뇨' 첫 상용 배치 추진...300MW 규모",
+   "날짜": "2026-12-04",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218070",
+   "구분": "전문지"
+  },
+  {
+   "n": 32,
+   "id": "A-65ca878a5206",
+   "매체": "Data Center Dynamics",
+   "제목": "AI workload platform Baseten secures $3bn in Series G funding round, following recent $1.5bn raise",
+   "날짜": "2026-12-05",
+   "링크": "https://www.datacenterdynamics.com/en/news/ai-workload-platform-baseten-secures-3bn-in-series-g-funding-round-following-recent-15bn-raise/",
+   "구분": "전문지"
+  },
+  {
+   "n": 33,
+   "id": "A-06a27c97fa61",
+   "매체": "Latent Space",
+   "제목": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+   "날짜": "2026-12-04",
+   "링크": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+   "구분": "뉴스레터"
+  },
+  {
+   "n": 34,
+   "id": "A-27ecb60a0b50",
+   "매체": "AI타임스",
+   "제목": "'데빈' 개발사 코그니션, 기업가치 102조...3개월 만에 63% 상승",
+   "날짜": "2026-12-04",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218107",
+   "구분": "전문지"
+  },
+  {
+   "n": 35,
+   "id": "A-6160bfcbaf28",
+   "매체": "AI타임스",
+   "제목": "전 구글 수석 과학자 제프 딘, RSI 스타트업으로 시드 투자 1.6조 유치",
+   "날짜": "2026-12-04",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218064",
+   "구분": "전문지"
+  },
+  {
+   "n": 36,
+   "id": "A-d67c7eac0c81",
+   "매체": "Data Center Dynamics",
+   "제목": "US House passes bill to overhaul federal permitting and make data centers cover generation and transmission costs",
+   "날짜": "2026-12-02",
+   "링크": "https://www.datacenterdynamics.com/en/news/us-house-passes-bill-to-overhaul-federal-permitting-and-make-data-centers-cover-generation-and-transmission-costs/",
+   "구분": "전문지"
+  },
+  {
+   "n": 37,
+   "id": "A-a11320209cae",
+   "매체": "Data Center Dynamics",
+   "제목": "Sweden's grid operator pauses large load connection decisions as data center demand surges",
+   "날짜": "2026-12-04",
+   "링크": "https://www.datacenterdynamics.com/en/news/swedens-grid-operator-pauses-large-load-connection-decisions-as-data-center-demand-surges/",
+   "구분": "전문지"
+  },
+  {
+   "n": 38,
+   "id": "A-345aeb1c541c",
+   "매체": "AI타임스",
+   "제목": "알리바바, 대형 모델급 성능에 노트북서 구동하는 '큐원4-35B-A3B' 공개",
+   "날짜": "2026-12-05",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218127",
+   "구분": "전문지"
+  },
+  {
+   "n": 39,
+   "id": "A-a85eb922c39c",
+   "매체": "The Decoder",
+   "제목": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+   "날짜": "2026-12-04",
+   "링크": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+   "구분": "전문지"
+  },
+  {
+   "n": 40,
+   "id": "A-d91c279220ee",
+   "매체": "AI타임스",
+   "제목": "미니맥스, 중국산 AI 칩에 최적화한 'M4' 공개...2조7400억 매개변수",
+   "날짜": "2026-12-05",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218100",
+   "구분": "전문지"
+  },
+  {
+   "n": 41,
+   "id": "A-145723ac7cad",
+   "매체": "The Decoder",
+   "제목": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+   "날짜": "2026-12-06",
+   "링크": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+   "구분": "전문지"
+  },
+  {
+   "n": 42,
+   "id": "A-c4c9c1b90ec6",
+   "매체": "AI타임스",
+   "제목": "딥시크, AI 안전 문제로 고성능 모델의 오픈웨이트 공개 제한 방침",
+   "날짜": "2026-12-04",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218098",
+   "구분": "전문지"
+  },
+  {
+   "n": 43,
+   "제목": "Salesforce Delivers Record Third Quarter Fiscal 2027 Results",
+   "매체": "Salesforce",
+   "날짜": "2026-12-02",
+   "링크": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
+   "구분": "웹 검색"
+  },
+  {
+   "n": 44,
+   "id": "A-49b419ccd3f7",
+   "매체": "AI타임스",
+   "제목": "블랙프라이데이 AI 쇼핑 이용 급증...에이전트 결제는 0.5% 미만",
+   "날짜": "2026-12-05",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218125",
+   "구분": "전문지"
+  },
+  {
+   "n": 45,
+   "id": "A-fc9590e2a400",
+   "매체": "AI타임스",
+   "제목": "네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 잇단 제한",
+   "날짜": "2026-12-05",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218106",
+   "구분": "전문지"
+  },
+  {
+   "n": 46,
+   "id": "A-8f5918fcca12",
+   "매체": "전자신문",
+   "제목": "[단독] 'AI 피클' 결제에 카드사 골머리…대책 회의 열었지만 '고심'",
+   "날짜": "2026-12-02",
+   "링크": "https://www.etnews.com/20261202000320",
+   "구분": "전문지"
+  },
+  {
+   "n": 47,
+   "id": "A-75401ca2f9f0",
+   "매체": "AI타임스",
+   "제목": "엠보, 350억 매개변수 휴머노이드 AI 공개…이동·조작 단일 모델로 통합",
+   "날짜": "2026-12-03",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218034",
+   "구분": "전문지"
+  },
+  {
+   "n": 48,
+   "id": "A-e053feff5b20",
+   "매체": "TechCrunch AI",
+   "제목": "Motional goes driverless in Las Vegas",
+   "날짜": "2026-12-02",
+   "링크": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+   "구분": "전문지"
+  },
+  {
+   "n": 49,
+   "id": "A-ad7c1ce906fd",
+   "매체": "AI타임스",
+   "제목": "테슬라, 메모리 대역폭 문제로 'AI4.5' 폐기...자율주행 전략 차질",
+   "날짜": "2026-12-04",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218063",
+   "구분": "전문지"
+  },
+  {
+   "n": 50,
+   "id": "A-e594b2a27d1d",
+   "매체": "AI타임스",
+   "제목": "딥시크·문샷·미니맥스, 피지컬 AI 개발 본격화…로봇 두뇌 경쟁 가세",
+   "날짜": "2026-12-06",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218141",
+   "구분": "전문지"
+  },
+  {
+   "n": 51,
+   "id": "A-15eccfa4cbeb",
+   "매체": "AI타임스",
+   "제목": "중국, 군사 활용 가능한 로봇 수출 제한...핵심 기술도 통제",
+   "날짜": "2026-12-01",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=217982",
+   "구분": "전문지"
+  },
+  {
+   "n": 52,
+   "id": "A-086ac6cd27a8",
+   "매체": "TechCrunch AI",
+   "제목": "There’s a lot of open-source robotics data all of a sudden",
+   "날짜": "2026-12-02",
+   "링크": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+   "구분": "전문지"
+  },
+  {
+   "n": 53,
+   "id": "A-23d1d1e8a6c7",
+   "매체": "AI타임스",
+   "제목": "LG전자, 첫 이족보행 휴머노이드 로봇 완성...CES 2027서 공개",
+   "날짜": "2026-12-02",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=217992",
+   "구분": "전문지"
+  },
+  {
+   "n": 54,
+   "id": "A-463ac34e7c52",
+   "매체": "AI타임스",
+   "제목": "삼성전자, CES서 첫 휴머노이드 공개…로봇 손에 폴더블 기술",
+   "날짜": "2026-11-30",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=217915",
+   "구분": "전문지"
+  },
+  {
+   "n": 55,
+   "id": "A-1073d07f31dc",
+   "매체": "AI타임스",
+   "제목": "정부·LG전자, 로봇 데이터팩토리 개소…AI 학습 데이터 병목 해소",
+   "날짜": "2026-12-03",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218069",
+   "구분": "전문지"
+  },
+  {
+   "n": 56,
+   "id": "A-65e1e09c2adf",
+   "매체": "AI타임스",
+   "제목": "과기정통부, 2027년 예산 29.7조 확정...AI 대전환 등 집중 투입",
+   "날짜": "2026-12-03",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218055",
+   "구분": "전문지"
+  },
+  {
+   "n": 57,
+   "id": "A-a29187bf3f89",
+   "매체": "AI타임스",
+   "제목": "'모두의 AI' 15일 출시...\"해외 유료 AI 성능 90%, 추론은 아직\"",
+   "날짜": "2026-12-01",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=217986",
+   "구분": "전문지"
+  },
+  {
+   "n": 58,
+   "id": "A-2c2b6ae1d522",
+   "매체": "AI타임스",
+   "제목": "크래프톤, 자체 AI 인프라에 5000억 쏜다...데이터센터 자회사 설립",
+   "날짜": "2026-12-02",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=217998",
+   "구분": "전문지"
+  },
+  {
+   "n": 59,
+   "제목": "Samsung nears record $15b deal for US cooling firm Modexus: report",
+   "매체": "The Korea Herald",
+   "날짜": "2026-12-06",
+   "링크": "https://www.koreaherald.com/article/10960428",
+   "구분": "웹 검색"
+  },
+  {
+   "n": 60,
+   "id": "A-5649d69c46b3",
+   "매체": "전자신문",
+   "제목": "삼성, 하만 넘는 '역대 최대 M&A' 임박…美 냉각기업 모덱서스 인수 막바지",
+   "날짜": "2026-12-05",
+   "링크": "https://www.etnews.com/20261205000074",
+   "구분": "전문지"
+  },
+  {
+   "n": 61,
+   "제목": "포항시, 8개 기업과 3조2000억원 AI 데이터센터 2단계 투자협약",
+   "매체": "세계일보",
+   "날짜": "2026-12-01",
+   "링크": "https://www.segye.com/newsView/20261201518724",
+   "구분": "웹 검색"
+  },
+  {
+   "n": 62,
+   "id": "A-7baab6ee1ad9",
+   "매체": "디일렉",
+   "제목": "한화시스템, 초거대 국방 AI 사업 수주",
+   "날짜": "2026-12-02",
+   "링크": "https://www.thelec.kr/news/articleView.html?idxno=66187",
+   "구분": "전문지"
+  },
+  {
+   "n": 63,
+   "id": "A-5986260c77ee",
+   "매체": "AI타임스",
+   "제목": "노타, SBVA·SK네트웍스 등서 334억 투자 유치…\"AI 추론 최적화 글로벌 확대\"",
+   "날짜": "2026-12-02",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218003",
+   "구분": "전문지"
+  },
+  {
+   "n": 64,
+   "id": "A-ec723f1290f9",
+   "매체": "AI타임스",
+   "제목": "KT, 오픈라우터 입점 한 달 AI 토큰 5000억개 처리...'젬마 4' 처리는 전체 20%",
+   "날짜": "2026-12-03",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218067",
+   "구분": "전문지"
+  },
+  {
+   "n": 65,
+   "제목": "Chinese AI firms halt IPO plans after Shanghai party chief’s downfall",
+   "매체": "The Standard (Reuters)",
+   "날짜": "2026-12-04",
+   "링크": "https://www.thestandard.com.hk/finance/article/350499/Chinese-AI-firms-halt-IPO-plans-after-Shanghai-party-chiefs-downfall",
+   "구분": "웹 검색"
+  },
+  {
+   "n": 66,
+   "id": "A-9718da58a4ad",
+   "매체": "전자신문",
+   "제목": "네이버, AI탭에도 광고 넣는다…AI 수익화 박차",
+   "날짜": "2026-12-05",
+   "링크": "https://www.etnews.com/20261205000099",
+   "구분": "전문지"
+  },
+  {
+   "n": 67,
+   "id": "A-6b04d34b26db",
+   "매체": "Data Center Dynamics",
+   "제목": "Meta negotiating deal with Blackstone-backed neocloud Crux AI to lease 375MW of TPU capacity – report",
+   "날짜": "2026-12-03",
+   "링크": "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/",
+   "구분": "전문지"
+  },
+  {
+   "n": 68,
+   "id": "A-2a3339b9b7ae",
+   "매체": "The Decoder",
+   "제목": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
+   "날짜": "2026-11-30",
+   "링크": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+   "구분": "전문지"
+  },
+  {
+   "n": 69,
+   "id": "A-b5079d550973",
+   "매체": "디일렉",
+   "제목": "마벨, 내년 주문형 반도체 매출 두 배 성장 전망",
+   "날짜": "2026-12-03",
+   "링크": "https://www.thelec.kr/news/articleView.html?idxno=66238",
+   "구분": "전문지"
+  },
+  {
+   "n": 70,
+   "id": "A-f334afd10eea",
+   "매체": "디일렉",
+   "제목": "AI 열풍에 광통신장비도 '품귀'...납기 18개월까지 늘어",
+   "날짜": "2026-12-01",
+   "링크": "https://www.thelec.kr/news/articleView.html?idxno=66098",
+   "구분": "전문지"
+  },
+  {
+   "n": 71,
+   "id": "A-8191b68bbd1b",
+   "매체": "AI타임스",
+   "제목": "오픈AI·앤트로픽 등 8개사 공동성명...\"암호화 체계 신속 전환해야\"",
+   "날짜": "2026-12-04",
+   "링크": "https://www.aitimes.com/news/articleView.html?idxno=218082",
+   "구분": "전문지"
+  }
+ ]
+}
