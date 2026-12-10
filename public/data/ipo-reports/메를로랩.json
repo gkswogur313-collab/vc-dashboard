@@ -1,0 +1,69 @@
+{
+ "회사명": "메를로랩",
+ "시장": "KQ",
+ "file": "메를로랩",
+ "단계": {
+  "청구": {
+   "기준일": "2026-12-10",
+   "generated_at": "2026-12-10T19:07:56+09:00",
+   "기사": [
+    {
+     "제목": "삼호그린, 1500억 국민성장펀드 가동…메를로랩에 첫 투자",
+     "매체": "톱데일리",
+     "날짜": "2026-11-19",
+     "링크": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LYW5WMTIxLTNVMGM5VHJnUUxsaWl0c0JwUzZVbThkQVhQMk45QW5LV042ejdqUHdnVTNKeU5JZ3VncGpaemxGWHBHbjE1cjhi?oc=5"
+    },
+    {
+     "제목": "메를로랩, 운영자금 29억9999만원 조달 위해 제3자배정 유상증자 결정",
+     "매체": "디지털투데이",
+     "날짜": "2026-11-18",
+     "링크": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13MkJMQk9tTWY1WlNvenpPQnBDWW5CWnZ1SUtJUW1VUERqaUlkZGJDdm00RlhkUGFhdmlnWDRSeUwxQ1AzX2VXSHJOZGthVElMcU5HR3dTdENHcklUYjFLSlRWeElrVGx1bDlDYzV1UVVYd19ERVpoMGs5TQ?oc=5"
+    },
+    {
+     "제목": "배선 공사 없는 실내 위치추적…메를로랩, CES 2027서 혁신상 영예",
+     "매체": "디지틀조선일보",
+     "날짜": "2026-11-11",
+     "링크": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdUtZVXNWeW1xeXZ1N3Q5X0JSQUlrUWNldzBLdXo5clR1bHNqeEFTUmlCMHNRYV9BYUxMVXo5UlZtcG1ZQmxCcHJQMGVJakZTd24wTzRCV1lvLXpBcWtqWjgxQmhzekhPSWtsN3FRX3c4eFc1QXV6VjRzVS1aUktCVkZkbHhNaXfSAXtBVV95cUxQTXVxTTFKc01pRXBPWUxTR1RwMFlXSGNwNENldmd5TWdjdHRkT0FYNXZJMnpiaUc1RkZfZlVudG5HRlJHamxWSzROZ1hhZHl1NWhyUW5zdFd5aTZsenEwaV8tNUxEMlRLUUI5QVNxZlEyVDJHS0dSeHl1R2M?oc=5"
+    },
+    {
+     "제목": "메를로랩, CES 2027 혁신상 수상으로 스마트빌딩 시장 진출 가속화",
+     "매체": "스페셜타임스",
+     "날짜": "2026-11-11",
+     "링크": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zS3ZyWXEtc0pvcWJoNjlHOXN3MEctOHB6dGFWR0JKZVRSQjdFOFRjN18xVmxnSXp3QVBzQ0RQT3hhRjdrVEwtNUk1ZVN6bW5ZSHFyUi02SExsSUJUNFFWMnlOUG1oM3dkZUl2VHA1UXNlTDA?oc=5"
+    }
+   ],
+   "요약필요": true,
+   "요약": null,
+   "메모": []
+  }
+ },
+ "회사정보": {
+  "정식명칭": "메를로랩 주식회사",
+  "영문명": "MERLOT LABORATORIES INC.",
+  "대표자": "신소봉",
+  "설립일": "2012-06-13",
+  "업종코드": "58221",
+  "결산월": "12월",
+  "주소": "서울특별시 금천구 디지털로9길 68 2002~2005호(가산동, 대륭포스트타워5차)",
+  "홈페이지": "www.merlotlab.com",
+  "전화": "02-862-1700"
+ },
+ "공모": {
+  "청구일": "2026-12-10",
+  "승인일": "2025-02-05",
+  "심사상태": "청구서 접수",
+  "신고서제출일": "",
+  "수요예측시작": "",
+  "수요예측종료": "",
+  "청약시작": "",
+  "청약종료": "",
+  "납입일": "",
+  "상장예정일": "",
+  "상장일": "",
+  "확정공모가": "",
+  "공모금액": "",
+  "주관사": "신한투자증권 주식회사"
+ },
+ "현재단계": "청구",
+ "updated_at": "2026-12-10T19:07:56+09:00"
+}
