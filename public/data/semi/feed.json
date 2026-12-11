@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-10T09:58:58.985Z",
- "count": 2477,
+ "generated_at": "2026-12-11T11:11:34.767Z",
+ "count": 2563,
  "sources": [
   {
    "id": "thelec-kr",
    "매체": "디일렉",
    "분류": "전문지",
    "ok": true,
-   "count": 17,
-   "added": 17
+   "count": 12,
+   "added": 9
   },
   {
    "id": "thelec-en",
    "매체": "THE ELEC (영문)",
    "분류": "전문지",
    "ok": true,
-   "count": 23,
-   "added": 23
+   "count": 18,
+   "added": 9
   },
   {
    "id": "semieng",
@@ -24,15 +24,15 @@
    "분류": "전문지",
    "ok": true,
    "count": 10,
-   "added": 10
+   "added": 2
   },
   {
    "id": "eetimes",
    "매체": "EE Times",
    "분류": "전문지",
    "ok": true,
-   "count": 6,
-   "added": 4
+   "count": 5,
+   "added": 1
   },
   {
    "id": "semianalysis",
@@ -40,7 +40,7 @@
    "분류": "뉴스레터",
    "ok": true,
    "count": 20,
-   "added": 1
+   "added": 0
   },
   {
    "id": "fabknow",
@@ -54,9 +54,8 @@
    "id": "chipletter",
    "매체": "The Chip Letter",
    "분류": "뉴스레터",
-   "ok": true,
-   "count": 20,
-   "added": 11
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "id": "asianometry",
@@ -71,23 +70,23 @@
    "매체": "SEMI (구글 뉴스 경유)",
    "분류": "협회·통계",
    "ok": true,
-   "count": 16,
-   "added": 3
+   "count": 21,
+   "added": 9
   },
   {
    "id": "gn-semi-kr",
    "매체": "SEMI 보도 (국내 기사)",
    "분류": "협회·통계",
    "ok": true,
-   "count": 23,
-   "added": 14
+   "count": 25,
+   "added": 3
   },
   {
    "id": "gn-ksia",
    "매체": "한국반도체산업협회 (기사)",
    "분류": "협회·통계",
    "ok": true,
-   "count": 51,
+   "count": 42,
    "added": 7
   },
   {
@@ -95,8 +94,8 @@
    "매체": "소부장 (국내 기사)",
    "분류": "뉴스",
    "ok": true,
-   "count": 53,
-   "added": 10
+   "count": 57,
+   "added": 15
   },
   {
    "id": "gn-research-kr",
@@ -104,14 +103,14 @@
    "분류": "연구기관",
    "ok": true,
    "count": 38,
-   "added": 2
+   "added": 6
   },
   {
    "id": "gn-kotra",
    "매체": "KOTRA 해외시장뉴스 (구글 뉴스 경유)",
    "분류": "연구기관",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "added": 0
   },
   {
@@ -119,16 +118,16 @@
    "매체": "장비사 실적 (기사)",
    "분류": "기업 IR",
    "ok": true,
-   "count": 88,
-   "added": 15
+   "count": 93,
+   "added": 17
   },
   {
    "id": "gn-tsmc-ir",
    "매체": "TSMC·메모리 실적 (기사)",
    "분류": "기업 IR",
    "ok": true,
-   "count": 54,
-   "added": 12
+   "count": 51,
+   "added": 10
   }
  ],
  "items": [
@@ -143,6 +142,666 @@
    "요약": "파네시아가 미국 고성능컴퓨팅 기업 OSS와 인공지능(AI) 데이터센터용 CXL 스위치 트레이를 공동 개발한다.파네시아는 10일 자체 개발한 'PCIe 6.4-CXL 3.2 퓨전 스위치'를 OSS의 확장 시스템 설계·제조 기술과 결합해 스위치 트레이를 개발한다고 밝혔다. OSS는 나스닥 상장사로, 20년 이상 PCIe 기반 고속 인터커넥트 시스템을 개발해왔다.이번 제품은 파네시아가 글로벌 협력사들과 구축 중인 AI 데이터센터용 CXL 어플라이언스의 일부로 개발된다. 어플라이언스는 중앙처리장치(CPU)와 스위치, 메모리, 가속기를 하나",
    "수집일": "2026-12-10",
    "구글경유": false
+  },
+  {
+   "id": "f26de05a53a6",
+   "src": "thelec-kr",
+   "분류": "전문지",
+   "매체": "디일렉",
+   "제목": "메모리 값 오른 탓에... 하이퍼엑셀, 베르다 출시가 최대 50% 인상",
+   "링크": "https://www.thelec.kr/news/articleView.html?idxno=66699",
+   "날짜": "2026-12-11",
+   "요약": "하이퍼엑셀이 1세대 인공지능(AI) 추론용 반도체 '베르다(Bertha)'의 출시 가격을 당초 계획보다 최대 50% 높일 전망이다. 메모리 반도체 가격 급등으로 원가 부담이 커진 영향이다.11일 업계에 따르면 하이퍼엑셀은 베르다의 PCIe 카드 기준 판매가격을 당초 5000달러 수준으로 고려했으나 최근 최대 7500달러로 가격 책정 전략을 수정했다.하이퍼엑셀은 가격 경쟁력 확보를 위해 베르다에 고대역폭메모리(HBM) 대신 저전력 D램(LPDDR5X)을 채택했다. PCIe 카드에 16기가바이트(GB) 용량의 LPDDR5X 8개가 탑재",
+   "수집일": "2026-12-11",
+   "구글경유": false
+  },
+  {
+   "id": "730efe78ccf1",
+   "src": "thelec-kr",
+   "분류": "전문지",
+   "매체": "디일렉",
+   "제목": "'차남' 이규민, '장녀' 이민경 승진...원익그룹 임원 인사 단행",
+   "링크": "https://www.thelec.kr/news/articleView.html?idxno=66713",
+   "날짜": "2026-12-11",
+   "요약": "이용한 원익그룹 회장의 차남인 이규민 원익IPS 전무가 부사장으로 승진했다. 장녀인 이민경 원익H&X 상무는 전무로 올라섰다. 지난해에 이어 올해도 오너 2세의 승진 인사가 이뤄진 것이다. 장남인 이규엽 원익큐엔씨(QnC) 전무는 지난해 그룹 인사에서 부사장으로 승진한 바 있다. 원익그룹은 2027년 정기 임원 인사를 단행했다고 11일 밝혔다. 이번 인사에서 사장 1명, 부사장 2명, 전무 8명, 상무 15명 등 총 26명이 승진했다.이 신임 부사장은 반도체 장비 계열사인 원익IPS에서 경영기획본부장을 맡아 왔다. 이 신임 전무는",
+   "수집일": "2026-12-11",
+   "구글경유": false
+  },
+  {
+   "id": "5abb1c52bd0b",
+   "src": "thelec-kr",
+   "분류": "전문지",
+   "매체": "디일렉",
+   "제목": "딥엑스, IP-R&D 우수기관 최우수상 수상",
+   "링크": "https://www.thelec.kr/news/articleView.html?idxno=66709",
+   "날짜": "2026-12-11",
+   "요약": "딥엑스가 글로벌 반도체, IT 기업의 특허를 분석해 차세대 인공지능(AI) 반도체 개발 전략에 활용한 성과로 '2026년 IP-R&D 우수기관' 최우수상을 받았다.딥엑스는 11일 열린 2026 IP-R&D 컨퍼런스에서 지식재산처장상을 수상했다고 밝혔다.딥엑스는 지난해 상반기부터 글로벌 반도체, IT 기업 26곳의 특허를 조사해 유효특허 897건을 추렸다. 이 가운데 자사 기술과 관련성이 높은 특허를 분석해 전력 효율과 메모리 구조 등 차세대 온디바이스 AI 반도체 개발 방향을 정하는 데 활용했다. 제품 출시 전 특허 분쟁 가능성도",
+   "수집일": "2026-12-11",
+   "구글경유": false
+  },
+  {
+   "id": "556363a4d35a",
+   "src": "thelec-kr",
+   "분류": "전문지",
+   "매체": "디일렉",
+   "제목": "JWMT, 다음 주 코스닥 상장예비심사 청구",
+   "링크": "https://www.thelec.kr/news/articleView.html?idxno=66711",
+   "날짜": "2026-12-11",
+   "요약": "JWMT(옛 중우엠텍)가 다음 주 코스닥 상장예비심사를 청구한다. 내년 상반기 상장이 목표다. 기업공개(IPO)로 조달한 자금은 경기 시흥 유리기판 2공장 구축에 투입한다. 유리 관통홀(비아) 가공부터 도금, 연마까지 위탁생산하는 유리기판 파운드리 사업을 본격적으로 확대한다. 11일 업계에 따르면 JWMT는 최근 반도체 유리기판 가공 기술로 코스닥 기술특례상장을 위한 기술성평가를 마쳤다. 다음 주 한국거래소에 상장예비심사 신청서를 제출한다. 대표 주관사는 미래에셋증권이다. 기술특례상장은 우수한 기술력을 지닌 기업에 상장을 위한 재무",
+   "수집일": "2026-12-11",
+   "구글경유": false
+  },
+  {
+   "id": "3f32484b2bc1",
+   "src": "thelec-kr",
+   "분류": "전문지",
+   "매체": "디일렉",
+   "제목": "코오롱인더, 전자재료 사업 2208억원에 IMM PE로 넘긴다",
+   "링크": "https://www.thelec.kr/news/articleView.html?idxno=66676",
+   "날짜": "2026-12-11",
+   "요약": "코오롱인더스트리가 반도체 패키지와 디스플레이에 쓰이는 전자재료 사업을 2208억원에 IMM프라이빗에쿼티(IMM PE)에 매각한다. 인공지능(AI) 반도체용 소재로 키우고 있는 변성 폴리페닐렌옥사이드(mPPO)는 매각 대상에서 제외했다.코오롱인더스트리는 10일 이사회를 열어 스페셜티 사업본부 산하 전자재료 사업과 관련 지분 양도를 승인하고 IMM PE와 본계약을 체결했다고 밝혔다. 거래는 내년 상반기 중 마무리할 예정이다.매각 대상은 드라이필름 포토레지스트(DFR), 오버코트(OC), 유기발광다이오드(OLED) 봉지재 국내 사업과 중",
+   "수집일": "2026-12-11",
+   "구글경유": false
+  },
+  {
+   "id": "830a4a40d6fb",
+   "src": "thelec-kr",
+   "분류": "전문지",
+   "매체": "디일렉",
+   "제목": "시높시스, 차세대 반도체 공정 시뮬레이션 '센타우루스 II' 공개",
+   "링크": "https://www.thelec.kr/news/articleView.html?idxno=66697",
+   "날짜": "2026-12-11",
+   "요약": "시높시스가 반도체 공정과 소자 개발에 쓰이는 차세대 기술 컴퓨터지원설계(TCAD) 플랫폼 '센타우루스 II'를 공개했다. 인공지능(AI)과 멀티피직스 시뮬레이션을 결합해 반도체 개발에 필요한 분석 시간을 줄이는 것이 핵심이다.시높시스는 10일(현지시간) 센타우루스 II를 발표했다고 밝혔다. 기존 TCAD에 앤시스 멀티피직스 분석, AI 기반 서로게이트 모델링, 에이전틱 워크플로우, 그래픽처리장치(GPU) 가속 기능을 통합했다.TCAD는 실제 웨이퍼를 만들기 전에 반도체 공정과 소자의 동작을 가상으로 시험하는 도구다. 차세대 공정과",
+   "수집일": "2026-12-11",
+   "구글경유": false
+  },
+  {
+   "id": "6b028a767818",
+   "src": "thelec-kr",
+   "분류": "전문지",
+   "매체": "디일렉",
+   "제목": "젠슨 황, 연봉 1달러로 삭감",
+   "링크": "https://www.thelec.kr/news/articleView.html?idxno=66686",
+   "날짜": "2026-12-11",
+   "요약": "불륜 파문으로 사임했다가 복귀한 젠슨 황 엔비디아 최고경영자(CEO)의 연간 기본급이 1달러(약 1300원)로 삭감됐다. 2500억원 상당의 주식 보상 권리도 박탈당했다.엔비디아는 9일(현지시간) 미국 증권거래위원회(SEC)에 제출한 공시에서 \"이사회 보상위원회가 지난 7일 황 CEO의 연간 기본급을 1달러로 낮추기로 했으며, 황 CEO도 이에 동의했다\"고 밝혔다.황 CEO의 2026회계연도 기본급은 약 150만달러(약 20억원)였다. 주식 보상 2480만달러와 현금 성과급 600만달러 등을 포함한 전체 보수는 약 3634만달러(약",
+   "수집일": "2026-12-11",
+   "구글경유": false
+  },
+  {
+   "id": "d30878f762cc",
+   "src": "thelec-kr",
+   "분류": "전문지",
+   "매체": "디일렉",
+   "제목": "한국첨단안전산업협회, '2026 첨단안전산업인의 밤' 개최",
+   "링크": "https://www.thelec.kr/news/articleView.html?idxno=66696",
+   "날짜": "2026-12-11",
+   "요약": "한국첨단안전산업협회(KOHSIA)가 지난 10일 서울 그랜드 인터컨티넨탈 서울 파르나스에서 '2026 첨단안전산업인의 밤'을 개최했다.행사는 '인공지능(AI) 대전환, 첨단안전산업의 새로운 미래를 열다'를 주제로 열렸다. 산업 발전 유공자와 우수 기술을 시상하고 정부·공공기관의 2027년 정책과 지원사업을 공유했다.산업통상부 장관상은 제품·기술 부문에서 성창과 디플리가, 발전·진흥 유공 부문에서 김준경 슈타겐 연구소장과 아시아나IDT가 수상했다.첨단치안산업 신기술 공모전에서는 MDS인텔리전스가 통합부문 대상인 경찰청장상을 받았다.부",
+   "수집일": "2026-12-11",
+   "구글경유": false
+  },
+  {
+   "id": "fc33a9952a53",
+   "src": "thelec-kr",
+   "분류": "전문지",
+   "매체": "디일렉",
+   "제목": "'EUV 레이저 강자' 트럼프, 광패키징 시장 정조준",
+   "링크": "https://www.thelec.kr/news/articleView.html?idxno=66662",
+   "날짜": "2026-12-11",
+   "요약": "독일 레이저 장비기업 트럼프(TRUMPF)가 광패키징(CPO), 합성 다이아몬드 등 차세대 반도체 패키징 시장에 진출한다고 10일 밝혔다.베르톨트 슈미트 트럼프 최고기술책임자(CTO)는 10일 서울 마포 한국트럼프 본사에서 열린 기자간담회에서 \"향후 5~10년간 CPO 시장이 성장할 것으로 본다\"며 \"한국과 대만 기업들로부터 긍정적인 반응을 얻고 있다\"고 말했다.CPO는 빛으로 데이터를 주고받는 광소자를 반도체와 한 패키지로 만든 것이다. 기존 구리 배선은 데이터 전송 속도가 빨라질수록 신호 손실과 전력 소비량이 커진다. CPO는",
+   "수집일": "2026-12-11",
+   "구글경유": false
+  },
+  {
+   "id": "4a5b8abbae2e",
+   "src": "thelec-en",
+   "분류": "전문지",
+   "매체": "THE ELEC (영문)",
+   "제목": "Panmnesia, OSS to Develop CXL Switch Tray for AI Data Centers",
+   "링크": "https://www.thelec.net/news/articleView.html?idxno=16361",
+   "날짜": "2026-12-11",
+   "요약": "Panmnesia is partnering with US high-performance computing company One Stop Systems (OSS) to jointly develop a Compute Express Link (CXL) switch tray for artificial intelligence (AI) data centers.Panmnesia said Dec. 10 it will combine its proprietary PCIe 6.4-CXL 3.2 Fusion Switch with OSS\\'s expansi",
+   "수집일": "2026-12-11",
+   "구글경유": false
+  },
+  {
+   "id": "4dcae7888820",
+   "src": "thelec-en",
+   "분류": "전문지",
+   "매체": "THE ELEC (영문)",
+   "제목": "ASICLAND Wins $16.5 Million AI Chip Development Contract With Dnotitia",
+   "링크": "https://www.thelec.net/news/articleView.html?idxno=16356",
+   "날짜": "2026-12-11",
+   "요약": "ASICLAND has signed a $16.5 million artificial intelligence (AI) chip development contract with Dnotitia.ASICLAND said in a regulatory filing on Dec. 10 that it had signed a contract with Dnotitia to develop a semiconductor for high-performance AI infrastructure. The contract runs from Dec. 10 throu",
+   "수집일": "2026-12-11",
+   "구글경유": false
+  },
+  {
+   "id": "1f9eb2968128",
+   "src": "thelec-en",
+   "분류": "전문지",
+   "매체": "THE ELEC (영문)",
+   "제목": "ROHM Launches Solist-AI Starter Kit for Edge AI Evaluation",
+   "링크": "https://www.thelec.net/news/articleView.html?idxno=16355",
+   "날짜": "2026-12-11",
+   "요약": "ROHM has launched an artificial intelligence (AI) starter kit that enables edge devices to directly learn and detect abnormal operating conditions in industrial equipment and home appliances.ROHM said Dec. 10 it has begun selling the SK-AD06-D63Q2557TB starter kit, designed to simplify evaluation of",
+   "수집일": "2026-12-11",
+   "구글경유": false
+  },
+  {
+   "id": "8364f3968bf4",
+   "src": "thelec-en",
+   "분류": "전문지",
+   "매체": "THE ELEC (영문)",
+   "제목": "DEEPX to Unveil DX-Newton Robotics AI Platform at CES 2027",
+   "링크": "https://www.thelec.net/news/articleView.html?idxno=16354",
+   "날짜": "2026-12-11",
+   "요약": "DEEPX will unveil DX-Newton, an artificial intelligence (AI) software platform for robotics, at CES 2027 in Las Vegas next month. The company will also showcase DX-M2, its next-generation AI chip being developed using Samsung Electronics\\' 2-nanometer foundry process.DEEPX said Dec. 10 it will organi",
+   "수집일": "2026-12-11",
+   "구글경유": false
+  },
+  {
+   "id": "e01c84131d4a",
+   "src": "thelec-en",
+   "분류": "전문지",
+   "매체": "THE ELEC (영문)",
+   "제목": "ADTechnology Wins 27.4 Billion Won ASIC Order From Samsung-Backed Startup",
+   "링크": "https://www.thelec.net/news/articleView.html?idxno=16342",
+   "날짜": "2026-12-11",
+   "요약": "ADTechnology has secured a 27.4 billion won application-specific integrated circuit (ASIC) development order from Euclyd, a Dutch artificial intelligence (AI) chip startup backed by Samsung Electronics.ADTechnology disclosed on Dec. 10 that it signed a 27.3 billion won ASIC development contract with",
+   "수집일": "2026-12-11",
+   "구글경유": false
+  },
+  {
+   "id": "afa6ca3229d4",
+   "src": "thelec-en",
+   "분류": "전문지",
+   "매체": "THE ELEC (영문)",
+   "제목": "Chips&Media Unveils AI Image Enhancement IP",
+   "링크": "https://www.thelec.net/news/articleView.html?idxno=16340",
+   "날짜": "2026-12-11",
+   "요약": "Chips&Media has unveiled PIE, a semiconductor intellectual property (IP) designed to enhance video quality using artificial intelligence (AI). The technology improves image quality at the video input stage without modifying existing video codecs.Chips&Media said on Dec. 10 that it disclosed key spec",
+   "수집일": "2026-12-11",
+   "구글경유": false
+  },
+  {
+   "id": "3153f6bf44d8",
+   "src": "thelec-en",
+   "분류": "전문지",
+   "매체": "THE ELEC (영문)",
+   "제목": "Korea Battery Industry Association Plans Overhaul After Employee Misconduct",
+   "링크": "https://www.thelec.net/news/articleView.html?idxno=16365",
+   "날짜": "2026-12-11",
+   "요약": "About 20 employees of the Korea Battery Industry Association (KBIA) have been implicated in various forms of misconduct. The association plans to establish a new internal audit unit.The KBIA disclosed the findings on Dec. 10 following an internal investigation conducted by an independent external or",
+   "수집일": "2026-12-11",
+   "구글경유": false
+  },
+  {
+   "id": "fdc03e21b3e4",
+   "src": "thelec-en",
+   "분류": "전문지",
+   "매체": "THE ELEC (영문)",
+   "제목": "EUV Laser Supplier TRUMPF Targets Optical Packaging Market",
+   "링크": "https://www.thelec.net/news/articleView.html?idxno=16366",
+   "날짜": "2026-12-11",
+   "요약": "German laser equipment maker TRUMPF said Dec. 10 it is entering the next-generation semiconductor packaging market, targeting co-packaged optics (CPO) and synthetic diamond-based technologies.“We expect the CPO market to grow over the next five to 10 years,” Berthold Schmidt, chief technology office",
+   "수집일": "2026-12-11",
+   "구글경유": false
+  },
+  {
+   "id": "461929c48a21",
+   "src": "semieng",
+   "분류": "전문지",
+   "매체": "Semiconductor Engineering",
+   "제목": "Chip Industry Week In Review",
+   "링크": "https://semiengineering.com/chip-industry-week-in-review-167/",
+   "날짜": "2026-12-11",
+   "요약": "Next-gen TCAD; Intel’s 14A progress; power device verification; angstrom-scale metrology; SiC expansion; low-temp hybrid bonding; Nvidia’s mounting scrutiny; substrate capacity expansions; photonics investments; record chip equipment sales. The post Chip Industry Week In Review appeared first on Semiconductor Engineering .",
+   "수집일": "2026-12-11",
+   "구글경유": false
+  },
+  {
+   "id": "c6bf9073d6bb",
+   "src": "semieng",
+   "분류": "전문지",
+   "매체": "Semiconductor Engineering",
+   "제목": "From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow",
+   "링크": "https://semiengineering.com/from-polygons-back-to-geometry-completing-the-silicon-photonics-verification-flow/",
+   "날짜": "2026-12-11",
+   "요약": "Workflows to reconstruct curved geometries, extract true centerlines and width profiles, and execute comprehensive physical verification. The post From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow appeared first on Semiconductor Engineering .",
+   "수집일": "2026-12-11",
+   "구글경유": false
+  },
+  {
+   "id": "56c2384c4d17",
+   "src": "eetimes",
+   "분류": "전문지",
+   "매체": "EE Times",
+   "제목": "Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book?",
+   "링크": "https://www.eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book/",
+   "날짜": "2026-12-11",
+   "요약": "Why demand sensing is a resilience function, not just a sales function—and how to build supply networks that can withstand the next cycle. The post Toward a $2.6T Semiconductor Market: Can You Trust Your Order Book? appeared first on EE Times .",
+   "수집일": "2026-12-11",
+   "구글경유": false
+  },
+  {
+   "id": "cac63a9e7876",
+   "src": "gn-semi",
+   "분류": "협회·통계",
+   "매체": "SEMI.org",
+   "제목": "The Next Decade of Semiconductor Scaling",
+   "링크": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FbnZDd1NKN0JEbi1PMEU1NkUzdVRkLVc2VENIZk1EZGJNYndfeU9NQlJFb25PbExEdmJBMVNoRnFZZDZ4YWJOS2FWMmQ0SnVmQWhpZHA5TVZ6RXhkQWt5UjBKV0s1amg2YWFzcGtTMmFWZw?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "d4fc95575796",
+   "src": "gn-semi",
+   "분류": "협회·통계",
+   "매체": "SEMI.org",
+   "제목": "China Machinery Industry Diamond Group Co., Ltd.",
+   "링크": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcjBXT0c3MF9GdHhaaVRqOW5weEhNYzBnTkR5d1haLXdQclQyTGNsaDh6cnB4RnR5cWFMS1d5eTlzakZwakFrbzJqb3NuQ2hQWWdVVkVsQ2NlZlIxVWtLVzN1NjlEUFpzWklQcGVKUllvVGoycGJseFBoUFNQbzY1UTh5UEFJRHRQVC1kcXFQTnBkSk5aSkdSbQ?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "32aaf4a88d47",
+   "src": "gn-semi",
+   "분류": "협회·통계",
+   "매체": "SEMI.org",
+   "제목": "SEMI Industry Blueprints",
+   "링크": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EamVMaHBjeVdURnVQRG5rWEVoaWlUMWNGaWxVdlZ0VVViTFVVbERyMEUzdVhHZ0NLdVB2T05MdG9TaDlBT1FjUHZSNGVFVk1jZjc2NE1UMjc?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "76218e934298",
+   "src": "gn-semi",
+   "분류": "협회·통계",
+   "매체": "SEMI.org",
+   "제목": "MathWorks",
+   "링크": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zbWc0M2RQTml4cXZnbjA0MFlSU2dRVXRVU1lXWTBSdnk5OU8zVzQydE1PTTdvc0JVQjNWM0tIWC1UZWdWeWxqSWE2UmtrN1NZZUkwZDY3OVZhdEhMZElDOWl6X2laZ1JXd1ZLNA?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "e65294971255",
+   "src": "gn-semi-kr",
+   "분류": "협회·통계",
+   "매체": "올포칩",
+   "제목": "글로벌 반도체 장비 시장, 2028년 2,790억 달러로 사상 최대 전망",
+   "링크": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13ZFFMYzR6TXFDeEtXLWlJcDgyRGZUNzJpdGRGd1dXYmtFSDB1a3hqV3c3VVB1WWVsb2c4Y3pQbF9WMHFVQVZLTXNNTzFNSnh0MVFFdjY0ZUoxVl92T0xDNV9LTjg?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "b5f5991f5a30",
+   "src": "gn-semi-kr",
+   "분류": "협회·통계",
+   "매체": "데이터투자",
+   "제목": "라피스 세미컨덕터, LB세미콘 지분 5.34%→3.55%로 축소",
+   "링크": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iZFVIUUg5Z3hqbTRDMkMxWlVlMExhSDhERkhJVHZIT041MzMteDVpTlFNVS1hV0p2N0dvVjFQVFpIX3huRENMS3JSeHJzUHBhbDFyRlhBYl9oSXIySjJfdkNsa2M3SUhBMnZULTBBRXJVRVU?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "4802729d9dbb",
+   "src": "gn-ksia",
+   "분류": "협회·통계",
+   "매체": "캐드앤그래픽스",
+   "제목": "한국공작기계산업협회, ‘제26회 공작기계인의 날’ 열고 AI·데이터 기반 제조 혁신 결의",
+   "링크": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYWVLNFNkdmpyNFlnU0p4aXp1MDlqdmI3bkdFTjYtb0tZRHA1THJpdW1FdEhtVVlvaXh0UU1QVkJhZ3ZnSHpDaXdCSGV0b2J5T2VLNWRmUXZPbmNXMmZDeHZuY0Zia3F0bTdMLUpoSkxIOGg1RlRfS1lTU1czVlNSWTZNbklsZzhySXd5S2RR?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "38427fe15d93",
+   "src": "gn-ksia",
+   "분류": "협회·통계",
+   "매체": "뉴스톱",
+   "제목": "한국프랜차이즈산업협회 유공 포상…BBQ, 대통령 표창",
+   "링크": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ybWF2dnBLSmZhRUZSTmxyZ2otdWt2cGFpOWNZR0tIWERFYzlNaU4xVkZvVzFNakdpX19SZFdrTG1oNDF5UGdqRFpXZlhtMVgyS1BZTzhZUndhd2xwamc?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "902da517f202",
+   "src": "gn-ksia",
+   "분류": "협회·통계",
+   "매체": "아주경제",
+   "제목": "[전문가 칼럼] 역대 최대AI 예산, 2027년에 해내야 할 일",
+   "링크": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yRTlkWXBEd2Vxdk11ZDY4bVJDM2xZYm5CSlNFNEhPS3puRW5XUlVKbHF4akRkQ1JhQkF2QVRjNXp1WU5yQjJGMGRfM0JlZlp5WThzUWhreGVPZ9IBWEFVX3lxTE5jU2x0SjZqWXZEMTJSZm45VlZrcVh1dkE5OXRiSDFUZE56RkFVNzAtV3ExM183Ty1xRDRzaTQyblNjZEpTRVcyQXNLXzhMTTVhUWNwYTZZZi0?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "3acdd8994e55",
+   "src": "gn-sobujang",
+   "분류": "뉴스",
+   "매체": "아이뉴스24",
+   "제목": "기술유출 표적 된 반도체 이송장비…日 다이후쿠 수주 1조엔 육박",
+   "링크": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zbVZ4bjFkSnFjbV9mSGdRaVg0MVlGZ2diOG44S3FCb1pJYjd0QXIwYzliZERqQk9mLXI0c2xCbGVDTER5YWpibEV2SQ?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "e07dea5de082",
+   "src": "gn-sobujang",
+   "분류": "뉴스",
+   "매체": "FA저널",
+   "제목": "디아이티, SK하이닉스서 478억8,000만원 규모 반도체 제조장비 수주",
+   "링크": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXSm9hU3dVa2p4QTdESUpfS0U3bllQS18xM1pqWXZuV1F2em1PRWEzeUkyeXhYLUtqYVlwQmZoRzNWUEVTaWo4eVg1b0w5dzdFaWVQWUVTVWlTa2R6UzZEazFvaktkTWM5ZVVJ?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "64b655a5d8a5",
+   "src": "gn-sobujang",
+   "분류": "뉴스",
+   "매체": "데일리인베스트",
+   "제목": "디아이티 수주 478억원, 매출 대비 44.37%",
+   "링크": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uVmNnaWZRVEgyTlJERmc5bFE5MllfZmRodzlQRjNuSkRWeDh3XzNkcjM2WlRPQUt0WGtyN2p5dGk2UXBDcWsxUnRqVUNKbGhoWlpZekp0cUh1aHd2bEI2NXdPQjVUa3FYMTQydNIBb0FVX3lxTE5GQ2szS3cwNTZzMlVvdzFNMlpoNFdoV0R0U1RfYWRqbVpJa3hBQ3psRTl2cVJDOVF4MWRQc2NkQW1DdnU0SFZ0d3pHa0lBMTROZ0Z3T1ZDZmtJazZSTS1wb0NwNkN1VWJXVHpfQjR5OA?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "4c31cad944c8",
+   "src": "gn-sobujang",
+   "분류": "뉴스",
+   "매체": "팍스경제TV",
+   "제목": "태성, 심텍에 ‘동도금 장비’ 공급… 반도체 기판 도금 사업 본격화",
+   "링크": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuNk82T0F5U1VhdUFIbG1kVUVVSGFxOF9RNVJxTVBsbFVfTUxpYm1UaFhTa29LVjhaekJaYUlxcFlhUXZ1bWJtRlpvc1RMTndnQXVsdnUwLWJXbDZKT3NXR2ZTMGtrLUtN?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "8f4d1d3b12b8",
+   "src": "gn-sobujang",
+   "분류": "뉴스",
+   "매체": "전자신문",
+   "제목": "태성, 심텍 'SOCAMM'용 동도금장비 46억 원 규모 수주",
+   "링크": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXdWJIbWJiZm5VRndHMGg4Q0h4ZWRUOW1aRXIyY0g5TEVpakVLQjFZR25wOGZ5TEpIRHZORktOeG1YRm1McE9NTDNlMFRXQQ?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "d3b8059b5f30",
+   "src": "gn-sobujang",
+   "분류": "뉴스",
+   "매체": "데일리인베스트",
+   "제목": "[종목 포커스] 에이치브이엠, 美 우주 발사체 소재 수주 급증에 내년 최대 실적?",
+   "링크": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxSjM3a0ZjUjZxYk45aEdmekdoYmhjS090dFU5OWJ4aFRtWTdEOXFCZ3dGNlZ6bDhUR2xxdDQyRGd4TGVkNUM3dWZYMUNYTzNBTnR3MmVOaGdFRWFKTWR3UzR3aElpcVZQNWtkZ9IBb0FVX3lxTE9aQ19vcXduakhmVDhaSmJ0Q2o5UzNsdDFfWlRXS0tJWHNJRzFia1pSWjVzUDVkdE9ETzB1QVJYTFQwOWxQdzlJVkhzYU16UGlBZnl1UW1DcXVBZjZZUFpXWV96eUFzSmtYa2NueHZvTQ?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "c4695b799266",
+   "src": "gn-sobujang",
+   "분류": "뉴스",
+   "매체": "머니투데이",
+   "제목": "[더벨]태성, 심텍향 소캠 비아필 동도금 장비 수주",
+   "링크": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BTzFrcEJaN1dCV2tuOTdHSVh6SXAydEg3cGpKX0ZqYmlacDNva0U3MlFjVGRFNXBxUHRDOTA2bGJVX1A2UndKaDhnUXFlemtGQ1Y3LW1CSV9Gc1lhMkM5bFJqcXIzRE1V0gFuQVVfeXFMTWdnX2FvUHJ5bnpRV3FaMU5lbkZ1WGxfcHA4RXJVcUhZS3YtSVRKWHlqV3BWbTF4ZHk2Y3NlemlycElhMUNjRUlJSnJxazBySFJYVTVvWEZaOENkN3ZEWUdIT0RIbXk1d3lqdFRrMVE?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "8697f26fb891",
+   "src": "gn-sobujang",
+   "분류": "뉴스",
+   "매체": "FA저널",
+   "제목": "태성, 심텍서 45억9,200만원 규모 PCB용 동도금 장비 수주",
+   "링크": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TNzl0aTFvei1mbTRnTThFazBObXg2b0lZbURmMTZBRUdnWFJQRHhyZVF0eTNRNS1fYUhMYW5EbHBxakNZUXZvVnNyWE5rbTVSLUNJSXh3TF90ZU1NX0p1d0hmZTJJMHh1cXBJ?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "9948e45c0fe0",
+   "src": "gn-sobujang",
+   "분류": "뉴스",
+   "매체": "약업신문",
+   "제목": "현승건설,잇따른 수주-준공..첨단산업 생산시설 전문 건설사 입지 강화",
+   "링크": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SV3ROT1ZodXpLSjFQQ3E1UkwzOHZJNmtEcTZfMW5xVlVxeDdMR2pNZDhKYVVPdnRkYXdQd2FnSVYyTUJQUUxUbjRhSkxUTW5wQV81ZERPcTIxR0tpcGlZSndYWU8xQQ?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "c58f8754ef34",
+   "src": "gn-sobujang",
+   "분류": "뉴스",
+   "매체": "컨슈머타임스",
+   "제목": "태성, 심텍 'SOCAMM'용 동도금장비 수주",
+   "링크": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pcGQ4SnExMzNEZ3hKV3gyQXEyQUxOa3BseGdFQnVGMXNMRWFrdkVKWEdkNzlKSlBTcWRmSjJKajJpNmlmbUgwN0xjbXdqZ2JqYU1UT1ZxRGRxMmhDY3psYVQwZi12N0ZYalE?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "0beafea477e3",
+   "src": "gn-sobujang",
+   "분류": "뉴스",
+   "매체": "스페셜타임스",
+   "제목": "태성, 심텍 SOCAMM 동도금장비 수주…업계 최초 습식공정 토털 솔루션 확보",
+   "링크": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8ycm1sdFJjaGFGNmk1RENDM0FNcGNSZktiNE15bXZUbzFSeElZRXVRM0x3d0dOcEdXeUthTzU0YkZtQksxaE9zUzZkTFhMY010VW1ETjZ3SnlYY0dEcnloU2ZRTURwcUNFRGFESDRmUFExanM?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "cb98ffe2e4f3",
+   "src": "gn-research-kr",
+   "분류": "연구기관",
+   "매체": "시사뉴스",
+   "제목": "반도체 수출 美·中 쏠림에 커진 '외풍'…수출 1조 달러 시대 구조 재설계 과제",
+   "링크": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53aFgxSjVpWWU1blhsRWowc0lkY19aQ3BXZkF3M2tZSjR2WFZ2aDJIcy1xZDF0ZVhJSE5YRllTNm92UVM5WFVoOFVxUHF2TWRkRXNrZGtVOXhsUzRM?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "6db8862bd760",
+   "src": "gn-equip-ir",
+   "분류": "기업 IR",
+   "매체": "24/7 Wall St.",
+   "제목": "Applied Materials Tumbles 8% as a Broad Tech Selloff Deepens, Leaving the Chip Equipment Maker Down 19% in a Month",
+   "링크": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNVVjMVlCNDE3c2s2RHZ5UU1WX0xWMmtvWWlVblRkSkpmaGhaM0dFSG51dzFVQS1TUi00MlpubmktUklpUnJzREY5NHk2Smx4cllIc0VxMm84X0VBNlZySUpuN2dZWG5lb1BGUXpTX2RySFB3R1R3VlVYb1FWVVFfVWQ5a1RHSC1oWXdETlBkWVA5R1gxUlZDX3RPMUhLaV9JYzh1d0FmTlFNWGs5UzB6Vi1NbHc4bnNBRW9lS1BsY1N0QTZ1bm1rNUZxVXFqT2xtZGRDckdlY1dTQmRqTkdaeGJtZWFBbS1ENVRz?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "07c95b0001f7",
+   "src": "gn-equip-ir",
+   "분류": "기업 IR",
+   "매체": "TIKR.com",
+   "제목": "Applied Materials Sinks 7%, Lam Research Down 6% as Fed Hike Deepens Chip Selloff",
+   "링크": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUGNwWFQzUmhoSlN0UmRqQjVJOThmbEVTcEJzR2t1aGFoRllOWmdXVHBSbWxXZmtfam1PQWFITE1PaVNvUEdDNDM3Z2JfaWRWR2xIMDhCMDRqeTlPM0dybU5mQ0hMOHZCb2VZa1JvWWFZUHBaaWdJb01KcDdYZ1ZkUUN5Si1hWkduRE1mOXNnNG9UVjREMXFnWjhQbC1IX25qTzV4RjNjTQ?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "71e3b8a2ad5c",
+   "src": "gn-equip-ir",
+   "분류": "기업 IR",
+   "매체": "Yahoo Finance Singapore",
+   "제목": "Why Lam Research (LRCX) Dipped More Than Broader Market Today",
+   "링크": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLVlGLWhpa3dWNnNCZUhiUUZmeXhWaUNqTGh0OVRWR1B0RmRjamxTX2o3Tjg5ZlUtdUdFakNTdUMzMDJmRXpXLTItY2huY3V6WmctU1g3X1BhQkdRVjFWeElWYTEzQnRsWXcwYjlHZnhyc3Vkc1lpRlhCeWxTWFZCcTNGMA?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "588341d554d0",
+   "src": "gn-equip-ir",
+   "분류": "기업 IR",
+   "매체": "TIKR.com",
+   "제목": "77% Upside for Applied Materials? Citi Thinks So, and Here’s How",
+   "링크": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYlJUVGc3Zk1sbU8zdWhLeG1IazNPQzFlcG5kXy1HOVpjam1Gc1ZwdGNTN2lRbXJ4VGxDU25LU1k5Ynl4eVpYNGM4cmVwQmpBSFBqbHl2dmpNRlJ2UE16Q2ZmZ2MzQ1IzdlZHckR0cUxOS0pxWmlIMGExSzFtUnlRdWt1WEZRSEx2cmZmeEE5VQ?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "c04e2d52c098",
+   "src": "gn-equip-ir",
+   "분류": "기업 IR",
+   "매체": "Foreign Policy Journal",
+   "제목": "Applied Materials (NASDAQ: AMAT) Beats Qualcomm (NASDAQ: QCOM) As The Smarter Semiconductor Bet Despite Pricier Valuation",
+   "링크": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOd29iTkFHYmpzcXlmTnoxOHBNUm1WNGl3Y2duczMyX3JsN1VxTmdXY1dpZDVxMHU0RmRHUjZGZHFfdXEyWjBXVTB4ckFNV2s1RTJYcGpPWkowTmljcFkzdzBVTVNRQng0Tk1abExtYnllcV9sUmRhQXZXaDd0NENNU2Y4RGVncmxldnBLX0NGTGpoM3hlNER2bk1qdzNWYXMyQXNxUjREQ1JfajlmYVQtX2JaanpGbzBGcERtQThwSEFCa3IwVkdEZ0hqUEVyU1BLTUIwc1c1Ykd4bEl4bno0dklpQms4T19KV2dNN3ItRjVpSDVReVNv?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "727493d6e84d",
+   "src": "gn-equip-ir",
+   "분류": "기업 IR",
+   "매체": "장비사 실적 (기사)",
+   "제목": "Tokyo Electron stock: Nanya reports NT$3.24 billion equipment purchase - ad-hoc-news.de",
+   "링크": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUV84MGZ2OUFYX2liVWZUclJlSVRGc0dqbFc1a1NhUzQtcWRYNVdCUTdVNE0yVjRNeWg5YVAwLUJVOS1zdGd3LUlFWmF5cEQ0cDVxOEJIazJISUdVZUdjSmI4UkZHMFR6UEZWdHppM3NyeWhSMDl1Qm9hcF9UaHNRNk05ZVhHWWEtdUFHc3FYUmo4amg0M0ZiWUpiMlphS251S19LT3FLTmJwWE4wa1BDcE9zNTJpMl8xdzhIOGNGazhfMXFBRDVmdldsMGU?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "447733fc945e",
+   "src": "gn-equip-ir",
+   "분류": "기업 IR",
+   "매체": "장비사 실적 (기사)",
+   "제목": "ASML Holding stock: UBS keeps Buy rating, EUR 2,400 target - ad-hoc-news.de",
+   "링크": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSVdjRl9UOXlSYUFmYmFaSGMzaHUtZks1aXFBeXpZVi1yY3dDNjMwVF91SVJCV2RmMXh3TllNZDZWN0t3cEM3SFJxWVo3eXo5UGpQcXBFeXRCX0lmenBHU1daekhDa2FhYmh2X2o0RXNIT1NUTnYteWZvVjlrY3phZC1GaW5VU056eVhhb3NkMHJPLXBSejljMFhJMnZIa0tpUEhNc3BDUjJvVkNSa2hQZEJ3MURNN3JhM1Nj?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "b0a5f3419071",
+   "src": "gn-tsmc-ir",
+   "분류": "기업 IR",
+   "매체": "TIKR.com",
+   "제목": "Memory Stacked on AI Chips Arrives in 2028, 2029, per Micron’s Scott DeBoer. The Demand Is “Massive”",
+   "링크": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSC1HS1Y2SFc0eTd0VWx6VnNSVk5SUmdDYUxzS3NvYjByMWl3RTV6OXY4ZXNObHZ5enl0NVl6bThmYmhjNUZCYm9feFFwcVFmT3FnMTFxUUtTSFJBUndGN1Uxd21TZlpmMHZ5dFhqRTlQZXl6VjFEcjdfenlva3paUTlkU20wWU5TTWg5RVpmWG9yRjBxSTQ4eVUxekRhUC11b2J3SmNIaXFZNW5WYzFxbm9WN01NNWkyTzNReHk3UW5OU29McS1qV2xnd0JjQQ?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "66616c5807ed",
+   "src": "gn-tsmc-ir",
+   "분류": "기업 IR",
+   "매체": "TradingView",
+   "제목": "Samsung Electronics Stocks Rise 2.47% in Seoul on Micron's 11% Buyback Rally",
+   "링크": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjU2Q3ZVQVVmVkg0R3V0anRMeFRLekctN3Azbkpzd3VDeUJlNG9HVG5KclJJWFIzOWt4R2N4eDdmdkZYZ0J6MUE5RU1FWnFOZVAzN0ZiQzhONFBHLURpTVNscnhWVlhEQkhlVE5HYzhtMldZbVRyNVl5NENYVGh5cmNrRnZHbnphWVJRNUJJazVIMkpIYXRMaG5Hd3dWU3M1WVZRMloyMlRwR211bG1SNVViZ3NnV2lZM0haTXhNMFluLWc2Tk9YVTRQd2dJTXM?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "b401020aa47f",
+   "src": "gn-tsmc-ir",
+   "분류": "기업 IR",
+   "매체": "TIKR.com",
+   "제목": "Micron Rises 0.8% as Broadcom Earnings Lift AI Chips, UBS Names It a Top Memory Buy",
+   "링크": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTEJMSDRwdzV4c0tuekRxY0F3c2FBc2o4cUN1YVIyVVhrcTNOZlNOeS1MenB2bFhhZDFGNXNXaFp1aUdEbks3Z1BYd1NKTklGZC00XzZGRjBKdmRoblpPbE5QcDJ0UVRraTBiQUV3dklQaWdWNUt4WE9zM3BVM0FSQ2oxTE9SaW1uOTdPbVVUV0dqcG8zQjh2M09QSE0zbWFzSngwdXBCdDR4dEtfaTM5bmNZcjk0ejVhblNWb1pRTDVpVEVqWkluS3NwaThldEFWeXlDaTY5cmFzR3Q0YmdSWHd3?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "966f90f456b3",
+   "src": "gn-tsmc-ir",
+   "분류": "기업 IR",
+   "매체": "Yahoo Finance Singapore",
+   "제목": "5-star analyst resets Micron stock price target before earnings",
+   "링크": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeVh3MERmdG5oSHZIUnJfdEFMRkswbXNocm8tQVZyOVEtU0JweTd4dW1ZZER2Nm9ncHMxS2dJbWV0V2hxbGt4VE5lc1dYbWFfNjFub0FIeUZod1dIOGUzMmFLaHBnV1c1eVp1ZHBuckt0ZUdHLXRCV2FXZmRLVEJFaUM2cw?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "cb4048b43ecc",
+   "src": "gn-tsmc-ir",
+   "분류": "기업 IR",
+   "매체": "24/7 Wall St.",
+   "제목": "A 60-Year-Old Who Bought 1,000 TSMC Shares at $101 in 2023 Just Watched It Fall 4% Despite 64% Sales Growth. Here's What's Left of His $239,000 Gain",
+   "링크": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQNEprdXJGRlBIY2drOFQ2OGJmNFhBNUgyX21vNWs3N2dBaUljSV9Yd1FibUdNY3BrdVpRZF80dnV2VHhXQ2dSaG1BSWtTajlKZUwwYWlzWWJVdEF0RC1xSF9iZEZnY2U3QnpCbUF0S1pTckRwV3RkeHY0WC1Ia0xNdVkyUUpfWXNSd1NoR1EzeE1iN1BIWkYxUlJXZ3JkTjhTNjc4el8ycS1oV2VXaVV6bWMyby1LcVpkM2pWQ0V3cl8xWTZVQmlPekxjNXdWUDZ1RndqU2NqT3Z3dmo5QzhxU0p6dGtELUR5MFZyZVJEbXlPMG1Wd1o2QjJ0MUtpZ2RxRWRBTGFhUmVQa1VSS013WnNRZmExUHhhelVFQXB6NnViQkZXWjRGWTR4bTduWHRfSVZxY0ozOUQzTXRrbFJB?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "fc0ee6b52510",
+   "src": "gn-tsmc-ir",
+   "분류": "기업 IR",
+   "매체": "NDTV Profit",
+   "제목": "AI Made Taiwan And South Korea Market Darlings In 2026. Why Did India Miss Out?",
+   "링크": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPcjRRRDRXYzJmcnlodE9LNDhSbDBaOVJOTG83NE11cXowZC1DQ3FXN2JuVFJNeVh2ZUpHOEYwd0NpOGM3a1JLVWZPbmlmQXBSdEhMcm53Vzl2elZpTDNoY0VoMnEyV2dHbFJ4OTYwNS1JNlBseFhwM2t0bEhwRkxFWjFKazQzYWJxbzZCTlBlOHVTR21tQnlRWnJuZFR3VXc2NldJSTFYU0o5eGZSQ3NuZDlWdjI0b0lDbnAyT3Z4SE0tdlgtZmpyZTJzODZCcEZ3LVBtSm1CNDNTejAzalF5b3YxZGI3OUctRzRORE1RS08xZnNIbmEyaXhoZW8zUng2YjNOUElGb0dETVhWNklwYURlLVc1cDUtVnfSAaICQVVfeXFMTWtEUVdDUVRudUlSS2dyRTJIUWRqek9IT1hiaHJCVThvcl9qQmtPNzV2VmJWSldjUjFWYjJIV1hQd0JLRy1UWVE4UHA0UFZBbnFiWmFManFRZ2NlS0tTZHB1NHZzZTdnTkRURGRRcV9sRzBtS0Z5LWxuVk5UQ2IzSWszZDVkRzVZWkdOajN5UHR3N2Z5RS0zTlpSaW0wUFduTjRVbHhOU3hhbTZ2MHcwS0pTNjNWelFGaU52dURILVRKeTZaVWREcWs3eXpWLWlSQXpTTlhzRnVSMzlQVXJxT1lub3JpcldBTC1UMW96ai13Z1VfRkJkRTBPSWZ6NU9SRHZ0NlBNTlk3dmRnQUsyOUljc1pBQjdyeFJYV1BjSnVkRVE?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "531d2a0e1f4e",
+   "src": "gn-tsmc-ir",
+   "분류": "기업 IR",
+   "매체": "TradingView",
+   "제목": "Micron Stocks Climb 4% as $35.16 Billion Buyback Authorization Becomes Usable",
+   "링크": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaW8xNFFhQk1USW1KVlRlQmdITmROaDU5ZXNTb0NSa0dWU0lfZVlwc3RKdTljS1JxRXpPYXQxOGFYYzdBQ1F5UDVqTDRERFp0MF9jdzZKcGtFTFp1dzVFdXVUR0dDS2dhWklPVi1RdHBWUERZaTZKcXFEenF5Z2FBc194SlpPbGFKZUQ4QlJwMElEdzlxUTJieGtuTEcyZkN5Vk1yLWpTTV9RRUxuRGZDNW82WWFKLVAxaUd6b2VZWWwzaE1IbXVpVTBJcF90WmdY?oc=5",
+   "날짜": "2026-12-11",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
   },
   {
    "id": "910c08373022",
@@ -850,6 +1509,198 @@
    "날짜": "2026-12-10",
    "요약": "",
    "수집일": "2026-12-10",
+   "구글경유": true
+  },
+  {
+   "id": "c4f5b759521c",
+   "src": "thelec-en",
+   "분류": "전문지",
+   "매체": "THE ELEC (영문)",
+   "제목": "Com2uS Holdings Targets Solo Game Developers With AI",
+   "링크": "https://www.thelec.net/news/articleView.html?idxno=16337",
+   "날짜": "2026-12-10",
+   "요약": "Com2uS Holdings has entered the market for solo developers using artificial intelligence (AI) to create games. The company is making its game operations infrastructure, previously offered to game studios, available to individual developers. It aims to expand its game backend business as the number o",
+   "수집일": "2026-12-11",
+   "구글경유": false
+  },
+  {
+   "id": "0c0fa595352d",
+   "src": "gn-semi-kr",
+   "분류": "협회·통계",
+   "매체": "note",
+   "제목": "반도체용 X선 검사 장비의 세계 시장 규모: 연평균 성장률 9.7% 예측, 최신 트렌드와 수요 변화 2026-2032｜QYResearch",
+   "링크": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxYnh4OGtuamFMZldqQU9ITkVVOTlvalgyXzl5ZGVUTV93Nlk5NFl4a1RJdUxUMzd6Nno0T2c4WmoyRDBSTWxXUkFmQ01ZdmxpMzZoVk0zQjF5MmtjcHJj?oc=5",
+   "날짜": "2026-12-10",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "475c14036111",
+   "src": "gn-ksia",
+   "분류": "협회·통계",
+   "매체": "이투데이",
+   "제목": "[인터뷰] 日반도체장비협회 “삼성·SK의 주문이 日장비를 키웠다”…中 추격엔 위기감 [세미콘 재팬 2026]",
+   "링크": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jalVySDRuQm80QUZnaFlkcDhGMUF4cTJGVFlGdlVabVYyZU5wdE5VX2JBUzFKWXU2S2MxUFc4MHJsemlBY3VNNUEtbWxLbnhibVpFdA?oc=5",
+   "날짜": "2026-12-10",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "8e39dab0c13d",
+   "src": "gn-ksia",
+   "분류": "협회·통계",
+   "매체": "매일일보",
+   "제목": "한국배터리산업협회, 14억원대 비위 적발…산업부 별도 감사 착수",
+   "링크": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wZlpHbTVTUXZ6TjhxVHVjSUZVR0pqejM1aWxobXdzZmpqZmx6X0ZQcXpRc1ZjTWNSSnI1azFldlpfVXNnNEN3eDFPTkg0d25NM1MxV2tMbmdiZUZWZVlQdHcxY1I?oc=5",
+   "날짜": "2026-12-10",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "86d6202da2e9",
+   "src": "gn-ksia",
+   "분류": "협회·통계",
+   "매체": "아이뉴스24",
+   "제목": "한국배터리산업협회 '비위 무더기 적발'⋯직원 20여명 연루·일부 대기발령",
+   "링크": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE04ZGxQZUljMGlSZUxZSUNacnFLa2JyRU1JRkM3R0xqWTRjR19INHhDVmRBT1c5dE84ek81NDdDaGt6YUlGZWx4VFZTOA?oc=5",
+   "날짜": "2026-12-10",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "8b53cafbed87",
+   "src": "gn-ksia",
+   "분류": "협회·통계",
+   "매체": "직썰",
+   "제목": "한국배터리산업협회, 엄기천 협회장 중심 조직 쇄신…“비위 엄정 조치할 것”",
+   "링크": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iRi1iNXQzcGl4clctbVpNTXJ2QUowNkF2dW5DS1lBX01pS0FtY093WEZlbHR4aDg2aWYtTW1ReWNjb0luT091RlhndU1Cb3czNEpIYUhhaEtlNjI0Vk5KY05jUlhGMzJE0gFsQVVfeXFMT1dFa3hoME9iLTctQXVNam41UzAtb01UNWlnT2ZPbFB6VjZ0UmlyMW1HMVJCWGtuSTY1SFRmSlIyZXF1Tmt3NXhUWjAwcHA3d1lWYmhRT1B4bnJSMkhJSGd0NnFkXzNPMEhUU2E4?oc=5",
+   "날짜": "2026-12-10",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "5d68b5863804",
+   "src": "gn-equip-ir",
+   "분류": "기업 IR",
+   "매체": "Yahoo Finance",
+   "제목": "Lam Research (LRCX) Could Be 55% Undervalued Following Its AI Memory Narrative",
+   "링크": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeVhhWmJ3Q2Fac0ZiSjRQWG9xb3EteC0xcXRDRUJnQlQyU1VacGloRDJaWmYwNnJwMktUUVZNTGNkVnB0YzRTZnEtbVI0YWNFck1yVnFpYURrb1NfN1VWclZGUUszeUg4VmJ3NjJqdm1OM2J0cDhIUHhWbzN1VDFoS1VYeUg2ZkRKTE9mLWwtZVRYRUFwb0E?oc=5",
+   "날짜": "2026-12-10",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "92138f73a6d1",
+   "src": "gn-equip-ir",
+   "분류": "기업 IR",
+   "매체": "TIKR.com",
+   "제목": "Applied Materials Is Down 56% From Its June High. TSMC’s CEO Says He’s Short of Tools. Time to Buy?",
+   "링크": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcjY1M19td1VraHNxdmIzSks3TEo3Rjg3YlotZEVIMkEwUFhoWjRjZ2xDMU54RzZNV3dueUNCaE1TTU1mUGF4U2FrX1VqU3kzcVdqSXBIWFk1RXdKUHYxQlp2NFVQYVYtNDZIckdSYXdlTExiLTcwQUUtYkpYUDdMZ003dHlROEdwSnBjRV9zenRWbFg4akgwSnV1a3kydkZMWm5rbzFueG1QS0UteFdOUWtmczRJdXhSZW13?oc=5",
+   "날짜": "2026-12-10",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "68dff224864a",
+   "src": "gn-equip-ir",
+   "분류": "기업 IR",
+   "매체": "Seeking Alpha",
+   "제목": "ASML: Buy But Its Biggest Threat Is Not China, It's Washington",
+   "링크": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRnFPbU8yb29ENUlwOGtmX2Z2THJRTF9tSmRwWE9iODZ4SnFNOFZ6eDdyLUx2YnU1YXRkMlhnQ3oxZzVsdDFjdlhoN0NweTNMc0VkUTB2VnhMazZtV0NkTXp2QktpVmRMTWJFelExZmpEZGZEYlZLczhXV3l0THpkVUQtWDhXN0tBYU0zYU9fckpDRE1mUTFmUWc5Mm5TWnZfUmc?oc=5",
+   "날짜": "2026-12-10",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "cb466cc2a859",
+   "src": "gn-equip-ir",
+   "분류": "기업 IR",
+   "매체": "TIKR.com",
+   "제목": "Needham Cut Its Lam Research Target to $230 From $290. It Still Sees 20% Upside",
+   "링크": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUlpYb1VpVlg1Q2djLWRONHlkdXJQYUFyZGdmZVlzaU9TM0pDVks4REpjWnpsSzNDRHFvY2d0elJLRlVGazM0LXBJbUhnbG8zdEd0cjlHS0duTnVwWmZ1S1BwMHY0RTVNeVJGOEZTV240VlpsTHY3Wk5Fal9udnRfZVdHcnNjNDlCZExiTUViTXdaVHc5MDdHZnZWbE51QXRXMjhKVg?oc=5",
+   "날짜": "2026-12-10",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "2d3c7caf064b",
+   "src": "gn-equip-ir",
+   "분류": "기업 IR",
+   "매체": "TIKR.com",
+   "제목": "Applied Materials Keeps Sliding: Why Needham Still Sees 41% Upside",
+   "링크": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRGpIUy0xaUNqcEVQdDRLZWxsb09WTXBmNVlhUmZCZEFxU2NCQnJYSnZZQ19OSVRaanc3a3gybGoxcURRSkZzN1dobTROMGdzS2RCQWFTSndfQjZCWUdFa2VDemNmMGFXenp3Y2ZnczUwd1BZRFdzdlZXWWk0aGpjbzNzSXJpX1h5dURBSjZnckJLN0g4V0E?oc=5",
+   "날짜": "2026-12-10",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "5ef2ede935b7",
+   "src": "gn-equip-ir",
+   "분류": "기업 IR",
+   "매체": "TradingView",
+   "제목": "Lam Research Expects 15% CSBG Revenue Growth in 2027: Can It Deliver?",
+   "링크": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdnRIWTY1Z204RzdqWWZyaFZTWjRmRGtzNFp1blpHdXg2SWd3c3VLVWdjdDFJUWFEWkVOVFFGODFsRUVCakRRQ1J6SGVfMmhUOUo3UTZBSlBDY0FjYU5nNTZHMjBOdU1QeXdmVnFsNEppaktaeFhTaHdDd3JjQkN4ZV84TEpHTng4VHdMSUliOWtwUUF2YVdZTm9WOWRENWc2N2tzUWhQLWZ0OGFCMWVGVkllUF9oaGtFYVZYTmlLYw?oc=5",
+   "날짜": "2026-12-10",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "cb9fae8ad1f7",
+   "src": "gn-equip-ir",
+   "분류": "기업 IR",
+   "매체": "BNN Bloomberg",
+   "제목": "Stan Wong’s Top Picks for Dec. 9, 2026",
+   "링크": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMHdGUDBBdTZBYXpRTlNUOUhhWTJ0Ylg1UHU0SnJfeFJNWDFwNnppZ1JTT3NPcmhKQnRFLW81SWdjTlpidDlRVzQ0RG1PVy1VMlQzcklLNXhvLWtueWlOOXgxTGNzTlJGaDB2WnpWSzhaekNyNmxvdFZfbFllaDZTYmJ5UjhlTGN1bERB?oc=5",
+   "날짜": "2026-12-10",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "747f86329056",
+   "src": "gn-equip-ir",
+   "분류": "기업 IR",
+   "매체": "ANI News",
+   "제목": "Bengaluru Court restrains Lam Research from acting on termination notice in Embassy land deal issue",
+   "링크": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUllYMUN6cm1sUk90Vm1vTGxfcWtWMFhmS050TFd6UjNwUUNjYzhHT0liUjFxZGtMYnViQ3k5bUU5TmVLNFRqeS05ZjVRdy1sS185YzRsZlhJRmVZSVFNTF9VRlQ0bjFGRFlVQnUyVTlnVkZGZVN6VGhvckpsc0s1MGxEbWlIeGZqc2g0bFJzRWN0a0VTX0hmSlR3a3FRU2lYTGxEcUhlanNEWV85bmVtdEpLSHQ4cFowVTdqYnJuUURVdm9FZmZ0bkJ2bkQ1VFVFRlNUUHdObjFQMjRrMUpob3FVSlpwdw?oc=5",
+   "날짜": "2026-12-10",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "6f0b1ec50d3a",
+   "src": "gn-tsmc-ir",
+   "분류": "기업 IR",
+   "매체": "TIKR.com",
+   "제목": "Mike Wilson Is “Constructive on Semiconductors for the First Time Since June.” Finally",
+   "링크": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcEZ5U1RiUXg0V083YkRTeUktY0x4M0I0ODBPcHpycGdRUXZ0aGZkdkdWTTFINnpLR1R0ZngtZ3NfSVpkZWhwcGlfaVBCQTdZVklKSkJWMlhGaFk5cVBzbXlLZGJDT1JmX3dzOXFPbTVwckhBSi1uMy1qTVhDTmlJYU1tbnZ6Wnc2MUl0YWlQaG13YnRCM2JyNDBmZkY5Vjk4RmFKV0k5bEktb1B4cXpN?oc=5",
+   "날짜": "2026-12-10",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "169426b62d52",
+   "src": "gn-tsmc-ir",
+   "분류": "기업 IR",
+   "매체": "TIKR.com",
+   "제목": "Morgan Stanley Raises Its Apple Target to $373. Is It Still Too Low?",
+   "링크": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUjlndUI3YW0xN1JiSDRBZDduanB1OE53aEFwc2w0MVlhTDAzN2taRi0wZVc4UmZlcEZmdzEzTnFtRnlCNDRrS0M5dF93M3pHVVdER3lvWEhxUXVKYzl0MnRHQV9qdlBiVjdlb2VrRFBabE5KRWlEME56amU1MnVBd0g0VzdpLVlYZGpMOW9DWkxIY1NEelBZ?oc=5",
+   "날짜": "2026-12-10",
+   "요약": "",
+   "수집일": "2026-12-11",
    "구글경유": true
   },
   {
@@ -1861,6 +2712,42 @@
    "구글경유": true
   },
   {
+   "id": "f3f4136283f6",
+   "src": "gn-sobujang",
+   "분류": "뉴스",
+   "매체": "Naver Blog",
+   "제목": "미래산업, 136억 반도체 검사장비 공급계약 체결 : 네이버 블로그",
+   "링크": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZlppX1ZSZnRmaDd3NkVYRmNiWWJSUFRFQjlXTk9BRU52bmtfN0owYnFTOGpYTXJseGllajFoMnFkRVE0ZUJ4eXVJMlZNbGY1VTFsa2wxRmJRZ0wwX2htTDFqQjRIeWtnT3lZcHVVampfU1pTWlNRUVQzTW5fVi1OZVd2OF85aWdEUTlMNTYzZw?oc=5",
+   "날짜": "2026-12-09",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "7437eeca9809",
+   "src": "gn-equip-ir",
+   "분류": "기업 IR",
+   "매체": "Yahoo Finance Singapore",
+   "제목": "ASML warns chip industry to face knock-on effect from US curbs",
+   "링크": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNVFWdHJhQW1qLURlbmRnTlZlWXFUR2l5UWk5M0xFd3Z6WEo0N0RIOGZGRjRZa1h4UHBRS0M3SGRtX1VkbFdHSmVZTDNOVVBBQ3Q3WXpybU1BcXRiaE9wRkxyUjBtQU1IcFlhMEhyMXoyeFh6THhNQ2IyQkN4czBZQ25Wd0M?oc=5",
+   "날짜": "2026-12-09",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "1fff5cc4bc01",
+   "src": "gn-tsmc-ir",
+   "분류": "기업 IR",
+   "매체": "Nasdaq",
+   "제목": "Taiwan Semiconductor’s Massive Arizona Expansion Comes With a Price—Is It Worth It?",
+   "링크": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM2FDcTJjdlduTmZSWlQ5a0oxZjk0MHRwcmROLTMxLVAwWUlMS09UbE5mVXJXQ21tZEZ3ejNPY1ZYSHp2Ny1jemM1NWxORzRNeFVwdlZ4YjJ1a1JvdFF5YmpEZ09wTk94Y0xTbjI4UFJtM1FZZTYtQjNwNmt1UzVMeGtYVTJMajFId212T3h1UUNkNUpOUnZ6QmpKRUd0aXNKYTZkZzBR?oc=5",
+   "날짜": "2026-12-09",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
    "id": "60ebbb569681",
    "src": "thelec-kr",
    "분류": "전문지",
@@ -2785,6 +3672,42 @@
    "구글경유": true
   },
   {
+   "id": "a26cd8794f3e",
+   "src": "gn-semi",
+   "분류": "협회·통계",
+   "매체": "Connect@SEMI",
+   "제목": "Osamu Ohishi",
+   "링크": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSVJDNWVEeXh6YWdhOThZNTJYWG5nbnBGc1V1NzlHREFnUWxBb2dhdGhiMFhKUFhhcG1jS05mRG9uQ0IzZUxoTk8zblVma2piUnlaWFdueG9qYkNOeExVYkpod0dxczEzVkVKcGFjLVlnZ3RXZ1ZSU1lZZTFkejVWbkhFZFBjWmMtT0tXOXRxV2xZMlY2RUlHRA?oc=5",
+   "날짜": "2026-12-08",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "d62deed17c03",
+   "src": "gn-sobujang",
+   "분류": "뉴스",
+   "매체": "핀포인트뉴스",
+   "제목": "메리츠증권 \"반도체 장비 시장 2000억달러 돌파…2027년 장비주 슈퍼사이클 오나\"",
+   "링크": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HaGxiMjVUcVVoVjhfaEhuVW1UdDNGSU5Nd2l3dlB5YmJ3MU1uT3hhU0x6dXJ6LU1qbHhuT2ZnaGRuTGZZaTJORmhhb3BTUGhUWmVKOFhUQTNzc2M0TkZIRVlOYWlKeXZSTDJmY3RpbkhwbUU?oc=5",
+   "날짜": "2026-12-08",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "1ac8b9e3ded2",
+   "src": "gn-research-kr",
+   "분류": "연구기관",
+   "매체": "브릿지경제",
+   "제목": "무협, 내년 수출 1조4000억 달러 예상",
+   "링크": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpYlVZMWMzSDNqNTFCTkI2U01hWmFhak15amNfZUU0NUhLSG41djI2elE3bG10aDhEWWVfYjRuYWNtc0JNSFlXQkJ3Yl9CWWV1b09YRVlrZmdwdw?oc=5",
+   "날짜": "2026-12-08",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
    "id": "0f29c9b4c4b8",
    "src": "thelec-kr",
    "분류": "전문지",
@@ -3661,6 +4584,18 @@
    "구글경유": true
   },
   {
+   "id": "7f1547df1d8c",
+   "src": "gn-research-kr",
+   "분류": "연구기관",
+   "매체": "이코노미톡뉴스",
+   "제목": "[포스트 K반도체] 내년도 K수출 1조 4천억 불…\"반도체 이후 신 무역통상 전략 시급",
+   "링크": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16dUF3MjRidGpZM1paZWI2d0hwdkFKclZ4UXgzaDhrbl9NVnpjYzFadGEyY0FIalVyR2E2RUFCWV9XWjNtdlh1a3RNbnpRUUdTRkNidWdiMXNUMUlGVXRFRDMwOF9nZTBSWENfcmNn?oc=5",
+   "날짜": "2026-12-07",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
    "id": "19a77f09ab20",
    "src": "gn-sobujang",
    "분류": "뉴스",
@@ -4198,6 +5133,42 @@
    "날짜": "2026-12-06",
    "요약": "",
    "수집일": "2026-12-10",
+   "구글경유": true
+  },
+  {
+   "id": "0c2f38dba8a1",
+   "src": "gn-research-kr",
+   "분류": "연구기관",
+   "매체": "Chosunbiz",
+   "제목": "무협 “내년 한국 수출 1조4000억달러… 절반은 반도체”",
+   "링크": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb3ZWTEx1Q0JZOGZOTDJhY0tCYnNERGhSU2FVdDQ5T1lWM3ljTG5lVFFRMlJBbDJBZEpUbndXUTI0TDJ0d3IxSEdUa2FaU3BGY1lJZGVyREpUMTlPdHZrTnpwWllQcFk5S3BZckxqM3hUN1hRV0FzTExYTFNtSk5LelVIY1rSAZgBQVVfeXFMTVk1WHYwd3NRSXh3VGVUMElzX1VRMXBDZnp0SXBGeUh6YUF4YzZOWEdrM0R4aFhWR2FGZGZfNjBBZkxDVTVOX2Y2em5lNHpfM21RNVBkWTJVUmhqUHNlU0owcmF3RTAwVUxpbmhnUm1SWFJRa0ZfM1kwbkFJd1VGRUNDVld6LWJLVEl3OUZRUDBhLUpJRThzR3c?oc=5",
+   "날짜": "2026-12-06",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "1c9d2ccdee54",
+   "src": "gn-research-kr",
+   "분류": "연구기관",
+   "매체": "뉴시스",
+   "제목": "무협 \"내년 수출 1.4조 달러…반도체·컴퓨터 힘입어 2년 연속 1조 달러 돌파\"",
+   "링크": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51dHg5cGt5UkJSLXkwVlEwc2NXd1N6M1AySG1oMHpkVkEyUGdadlcwZGk2eUpPSDJmTE4wLWFhX3hJN1hvcGdfcllJb3ZqWXVCZDliMXNkTFJDQWFkYXgxStIBeEFVX3lxTE5tWGxoSk1HT0VJd1o3a0dRR1BRdmxNNGlHV0pCY1BabFRFU05DSC1qdHplbVdSemM4UmR4emxXV3d5TW9QeGRKTXc4N3Zya0tLbkRFWHpIWG9EX0l0UFNhVnd3MWp5UWJ5d3JvUzF5MkhTZmVwbURQNQ?oc=5",
+   "날짜": "2026-12-06",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "be38eeb05803",
+   "src": "gn-research-kr",
+   "분류": "연구기관",
+   "매체": "금강일보",
+   "제목": "무협, 내년 수출 1조 4000억 달러 전망",
+   "링크": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41bzAzQzZDczM1RHdxNjF6cmR5Z2M1a1BPeHowaENhTDhqZlZoZ1ZQQ3htX085eXp1bUQ5eWZYbUlIVzdnN2daZHZTVms5ZGp6V21LVzFEdmI3YUZwWC1KV1dVcnI3OVE0bUE?oc=5",
+   "날짜": "2026-12-06",
+   "요약": "",
+   "수집일": "2026-12-11",
    "구글경유": true
   },
   {
@@ -9457,6 +10428,18 @@
    "구글경유": true
   },
   {
+   "id": "a9786e6b998f",
+   "src": "gn-equip-ir",
+   "분류": "기업 IR",
+   "매체": "Nasdaq",
+   "제목": "ASML's Revenue Likely to Fall Due to the MATCH Act: Reason to Worry?",
+   "링크": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORnFqR0ROV2l1ZEMwRENHZEhvRTQtX1duYnJqVlVBZld4eENtWGNSMklfY1VXRExad3ZNU3hhb3pfRkFKVXJ5T3VWTlc2YmNwa1RFNXRqcTJQeWsyZG1mLWpaa2gtUmxqeUtKX3JQQzJkclJnOFhOMDJwWWcxTHdIc2RKZE9WR2xsb1kwSQ?oc=5",
+   "날짜": "2026-12-01",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
    "id": "3f2f88262f12",
    "src": "thelec-kr",
    "분류": "전문지",
@@ -10417,6 +11400,30 @@
    "구글경유": true
   },
   {
+   "id": "b2ee1fbb4c15",
+   "src": "gn-sobujang",
+   "분류": "뉴스",
+   "매체": "BBS",
+   "제목": "영우디에스피, 삼성디스플레이와 43억 6천만 원 규모 장비 공급계약 체결",
+   "링크": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aa1ZtOTdxRFVpbmdjVGFTN083OHBwSC01R3JQTktyemQ0MUVnRlJUQ21FSFNFYlg5OEtOeXMwRDVLREw4b1haMjJlS1lDNkJqTDJFU2NZVC0xNHBxNUNYTjFNay1sbmRhS1pB?oc=5",
+   "날짜": "2026-11-30",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
+   "id": "1826596ee34f",
+   "src": "gn-sobujang",
+   "분류": "뉴스",
+   "매체": "이머니뉴스",
+   "제목": "영우디에스피, 베트남 삼성디스플레이와 44억 원 규모 장비 공급계약",
+   "링크": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxdWJ6TC0yTUFZaEdxd3h3RVBNeDJNOS1qb0NrRVZkWW9XVElLUUJlaWNSWlVaWXdVY2RLRFpnRnE1dExBTExwNm00dVJxRFhrRjRYWThQbFozZTJlZHdzWlM0RTJLQWJmZjVya25nd1I?oc=5",
+   "날짜": "2026-11-30",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
+  },
+  {
    "id": "a240b580f86c",
    "src": "thelec-kr",
    "분류": "전문지",
@@ -10666,6 +11673,18 @@
    "날짜": "2026-11-29",
    "요약": "",
    "수집일": "2026-12-08",
+   "구글경유": true
+  },
+  {
+   "id": "d23aa5be50c5",
+   "src": "gn-semi",
+   "분류": "협회·통계",
+   "매체": "SEMI.org",
+   "제목": "TRUNGNAM - Exhibitor - SEMIEXPO VIET NAM 2026",
+   "링크": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPZm9wVlhrbjNBZ2ljRkptOS1YYkJ4alNjSXdtTTVJUjU0QzRvVHhrM1R4d2d5Vkw0eWNjVl9lUE45QkpUbHQ1WVBUUzE0dGxQb3BxclBnRTBzRmZYTDA3ci1vOVV2Y1o5QWlOOVI4OHpYTHZkMk9Pdjk2V1RVV3d3TkJWYm1ZWEg2ODN5b2JKZXFPR1pJWExHWWxqQ3J4WFRzV0VlX3cxUTR2ZWFuOXRCYXB2MWdUQURGOEdRbm5Mbk1kQzNBWlJzd0x1QlM5djRCNkFKRkJBS0V1cGZFS25lbjA5d3FsMV9JYlZLMWRDb2w3QWlfVjNzY0p6c1pOSzFYajFlZVJQQzBWZURvM1VqbDIxNVhfUjgwLTNWcmhnOEwwVG5pd0hlV25R?oc=5",
+   "날짜": "2026-11-29",
+   "요약": "",
+   "수집일": "2026-12-11",
    "구글경유": true
   },
   {
@@ -29819,6 +30838,18 @@
    "요약": "It's not the end of this washout.",
    "수집일": "2026-11-12",
    "구글경유": false
+  },
+  {
+   "id": "ec5da3a81115",
+   "src": "gn-semi",
+   "분류": "협회·통계",
+   "매체": "SEMI.org",
+   "제목": "Industry Networking Night",
+   "링크": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ212Tzktdm9wZEJnX0tyckU4aTA3X1JKOUduYVhSSVJWaWRuVDlTMW02SjJ2NkZCSWdvLVgxUm9adGtQUXZiT2diR0V6QzI0Y3ZoSzRHVGdIVDV2NGlVeHl1TzR6SFBtUzVRTVJZZVJjNmRnZmlmMFUtak80SjFoN3JSMGFaUQ?oc=5",
+   "날짜": "2026-07-02",
+   "요약": "",
+   "수집일": "2026-12-11",
+   "구글경유": true
   },
   {
    "id": "f892fd112964",
