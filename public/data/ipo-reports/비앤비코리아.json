@@ -56,8 +56,54 @@
      "링크": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oSWd1MFlTdkZDSEppUWl2T182ZmZsbW1OdFItTEE5UlA0YzFDd1VINDdkdTZTcUhyWTd5RzdMNmhlNEJRbzc3ZHhWYjQ5VFRQQWFTcVFneHRpeTJlVkFIdmFSSFdoZFhxN2dSSkZaUGVHSlHSAXdBVV95cUxQcWRfTHg3TjEzdDVGWmdIWUV3VG9ldmNSQi1HSWhXbG1OSDJDTGZWU3RnWlZDUlZNSUhmN2t1aXpucWFpMG9pYTRzd0tZUDAwUEdzSGhHdXNKdm9UMUliSjlQVlBoUzBSU3lHRWo3MEZLNF9OZzlFcw?oc=5"
     }
    ],
-   "요약필요": true,
-   "요약": null,
+   "요약필요": false,
+   "요약": {
+    "한줄": "하이트진로그룹 계열의 기초(스킨케어) 화장품 ODM 기업으로, 인디 뷰티 브랜드에 제품을 개발·생산해 공급한다 [1][3]",
+    "영위사업": [
+     "기초 화장품 중심 ODM/OEM, 기획·개발·생산 원스톱 솔루션 제공 [1]",
+     "기획·디자인·생산·마케팅·유통까지 지원하는 ODM 모델 [3]",
+     "주요 고객: 에이피알·달바글로벌 등 인디 뷰티 브랜드 [2]",
+     "2025년 매출 1,412억원(+76%), 영업이익 262억원(+58%), 연결 기준 [1]",
+     "김포 학운산단 신공장 건설 중, 1동 2027년 5월 가동 목표 [1]"
+    ],
+    "포인트": [
+     "매출의 약 73%가 핵심 고객 2곳에서 나와 고객 의존도가 높다고 지적됐다 [2]",
+     "2024년 10월 하이트진로 계열 서영이앤티가 세운 진백글로벌이 지분 전량을 인수했다 [3]",
+     "2010년대 '마유 크림'으로 성장했으나 사드 여파로 고전 후 K뷰티 호황으로 실적이 개선됐다 [4]",
+     "실적은 2022년 매출 329억원에서 2024년 803억원, 영업이익 46억원에서 166억원으로 늘었다 [3]"
+    ],
+    "refs": [
+     {
+      "n": 1,
+      "제목": "비앤비코리아, 2025년 매출액 1,412억원(+76%) 영업이익 262억원 달성",
+      "매체": "CNC News",
+      "날짜": "2026-04-20",
+      "링크": "https://www.cncnews.co.kr/news/article.html?no=10883"
+     },
+     {
+      "n": 2,
+      "제목": "'10조 수출 신화' K-뷰티, IPO 쏟아진다…높아진 상장 문턱",
+      "매체": "아시아경제",
+      "날짜": "2026-07-16",
+      "링크": "https://view.asiae.co.kr/article/2026071507501831232"
+     },
+     {
+      "n": 3,
+      "제목": "비앤비코리아, '입찰제안요청서' 배포 상장 '도전장'",
+      "매체": "코스인코리아닷컴",
+      "날짜": "2025-04-03",
+      "링크": "https://cosinkorea.com/mobile/article.html?no=54779"
+     },
+     {
+      "n": 4,
+      "제목": "전 세계 열풍 K뷰티 기업들, 상장으로 새도약 준비",
+      "매체": "SBS Biz",
+      "날짜": "2026-01-11",
+      "링크": "https://biz.sbs.co.kr/amp/article/20000284045"
+     }
+    ],
+    "작성": "2026-12-19"
+   },
    "메모": []
   }
  },
