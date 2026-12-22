@@ -129,8 +129,56 @@
      "링크": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxcEFCdVhpcHpxOWRNOS1wMXNEU1dHSnVrb2U3MkIwRmtNUmtBXzRvSndCRkJOQ2UzazRYUW9ETHBvcXJEdFJSZTJSTE1SNHQwQTRLbDBQYVJiUUpxVjNTdNIBeEFVX3lxTFA2cnk1Y1Q0N0Z3aGtyZ2RxTHRJUzVnX3VSSUFDclJSUDgxaW1ialY5blJPd0lPWkxBMC1SRWtiX1FTQlZMaEdPcG90dHYyYXVLUk95QkgwWFA3ajg4a1c3cGttYkJfZ1FfbnhXanM4Vk80RUxpbmZoXw?oc=5"
     }
    ],
-   "요약필요": true,
-   "요약": null,
+   "요약필요": false,
+   "요약": {
+    "한줄": "이차전지 전해질(LiPF6)과 화장품 첨가제·감열지 염료 등 정밀화학 소재를 만들어 공급하는 기업이다 [1]",
+    "영위사업": [
+     "이차전지 전해액 핵심 원료 LiPF6를 연속식 모듈화 공정으로 생산 [1]",
+     "군산 연 5,000톤 LiPF6 공장 2024년 11월 준공, 2026년 2분기 본격 양산 [1]",
+     "화장품 보습·보존 첨가제 HDO가 기존 주력 제품 [1]",
+     "감열지 염료(ODB-2)는 2024년 4분기 중단 후 2026년 8월 생산 재개 [1]",
+     "SK온·동화일렉트로라이트와 장기공급계약, 솔브레인과 구매 MOU [2]",
+     "2025년 매출 401억원, 영업손실 56억원(연결) [1]"
+    ],
+    "포인트": [
+     "동화일렉트로라이트 PPAP 승인(2026년 7월)과 솔브레인 품질승인(2026년 10월)을 마쳤다 [1]",
+     "2026년 3분기 누적 매출 475억원, 영업손실 9억원이다 [1]",
+     "12월 수요예측 부진 후 철회 대신 증권신고서를 정정해 공모를 2027년 1월로 미뤘다 [3][4]",
+     "희망공모가를 1만5,000~1만8,000원으로 낮췄고 공모금액은 210억~252억원이다 [3]",
+     "새 일정은 수요예측 2027년 1월 15~21일, 일반청약 1월 26~27일이다 [3][4]",
+     "군산공장 증설에 800억원을 투자할 계획이며 공모자금 투입은 160억원으로 줄었다 [3]"
+    ],
+    "refs": [
+     {
+      "n": 1,
+      "제목": "증권신고서",
+      "매체": "DART",
+      "링크": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000035"
+     },
+     {
+      "n": 2,
+      "제목": "[IPO 돋보기] '탈중국 LiPF6' 앞세운 PGT...IPO 한파 뚫어낼까",
+      "매체": "뉴스투데이",
+      "날짜": "2026-12-09",
+      "링크": "https://www.news2day.co.kr/article/20261208500261"
+     },
+     {
+      "n": 3,
+      "제목": "피지티, 공모 철회 대신 수요예측 재도전···1월 공모주는 '패자부활전'",
+      "매체": "시사저널e",
+      "날짜": "2026-12-17",
+      "링크": "https://www.sisajournal-e.com/news/articleView.html?idxno=425849"
+     },
+     {
+      "n": 4,
+      "제목": "공모 연기한 피지티, 몸값 낮췄지만 여전한 고평가 논란…왜?①",
+      "매체": "녹색경제신문",
+      "날짜": "2026-12-21",
+      "링크": "https://www.greened.kr/news/articleView.html?idxno=357999"
+     }
+    ],
+    "작성": "2026-12-23"
+   },
    "메모": [],
    "증권신고서": {
     "보고서명": "투자설명서",
